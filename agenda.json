@@ -1,219 +1,10 @@
 {
   "version_script": "v7-espn-localia",
-  "actualizado": "2026-12-04T01:41:28.224934-06:00",
+  "actualizado": "2026-12-04T14:37:15.419425-06:00",
   "zona_horaria": "America/Costa_Rica",
   "periodo_hasta": "2026-12-10",
-  "cantidad_eventos": 101,
+  "cantidad_eventos": 85,
   "eventos": [
-    {
-      "fecha": "2026-12-04",
-      "hora": "03:30",
-      "zona": "Costa Rica",
-      "deporte": "Automovilismo",
-      "liga": "Fórmula 1",
-      "evento": "Etihad Airways Abu Dhabi Grand Prix",
-      "canales": [
-        "Apple TV"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-04",
-      "hora": "05:00",
-      "zona": "Costa Rica",
-      "deporte": "Tenis",
-      "liga": "Tenis WTA",
-      "torneo": "Open Angers Loire Trélazé",
-      "categoria": "Women's Doubles",
-      "evento": "Lucija Ciric Bagaric / Angelica Moratelli vs. Sarah Iliev / Jenny Lim",
-      "canales": [],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-04",
-      "hora": "06:30",
-      "zona": "Costa Rica",
-      "deporte": "Tenis",
-      "liga": "Tenis WTA",
-      "torneo": "Open Angers Loire Trélazé",
-      "categoria": "Women's Singles",
-      "evento": "Zhang Shuai vs. Mina Hodzic",
-      "canales": [],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-04",
-      "hora": "09:00",
-      "zona": "Costa Rica",
-      "deporte": "Tenis",
-      "liga": "Tenis WTA",
-      "torneo": "Quito Open",
-      "categoria": "Women's Singles",
-      "evento": "Anastasia Zolotareva vs. Valeriya Strakhova",
-      "canales": [],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-04",
-      "hora": "09:00",
-      "zona": "Costa Rica",
-      "deporte": "Tenis",
-      "liga": "Tenis WTA",
-      "torneo": "Quito Open",
-      "categoria": "Women's Singles",
-      "evento": "Darja Semenistaja vs. Diletta Cherubini",
-      "canales": [],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-04",
-      "hora": "09:00",
-      "zona": "Costa Rica",
-      "deporte": "Tenis",
-      "liga": "Tenis WTA",
-      "torneo": "Open Angers Loire Trélazé",
-      "categoria": "Women's Singles",
-      "evento": "Elena Pridankina vs. Aliona Falei",
-      "canales": [],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-04",
-      "hora": "09:00",
-      "zona": "Costa Rica",
-      "deporte": "Tenis",
-      "liga": "Tenis WTA",
-      "torneo": "Quito Open",
-      "categoria": "Women's Singles",
-      "evento": "Marie Vogt vs. Laura Pigossi",
-      "canales": [],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-04",
-      "hora": "10:30",
-      "zona": "Costa Rica",
-      "deporte": "Tenis",
-      "liga": "Tenis WTA",
-      "torneo": "Quito Open",
-      "categoria": "Women's Singles",
-      "evento": "Ipek Oz vs. Julia Riera",
-      "canales": [],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-04",
-      "hora": "10:30",
-      "zona": "Costa Rica",
-      "deporte": "Tenis",
-      "liga": "Tenis WTA",
-      "torneo": "Quito Open",
-      "categoria": "Women's Doubles",
-      "evento": "Laura Pigossi / Darja Semenistaja vs. Miriana Tona / Marie Vogt",
-      "canales": [],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-04",
-      "hora": "11:30",
-      "zona": "Costa Rica",
-      "deporte": "Tenis",
-      "liga": "Tenis WTA",
-      "torneo": "Open Angers Loire Trélazé",
-      "categoria": "Women's Singles",
-      "evento": "Clara Burel vs. Sonay Kartal",
-      "canales": [],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-04",
-      "hora": "12:00",
-      "zona": "Costa Rica",
-      "deporte": "Tenis",
-      "liga": "Tenis WTA",
-      "torneo": "Quito Open",
-      "categoria": "Women's Doubles",
-      "evento": "Varvara Lepchenko / Anastasia Zolotareva vs. Zhibek Kulambayeva / Valeriya Strakhova",
-      "canales": [],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-04",
-      "hora": "13:00",
-      "zona": "Costa Rica",
-      "deporte": "Tenis",
-      "liga": "Tenis WTA",
-      "torneo": "Open Angers Loire Trélazé",
-      "categoria": "Women's Singles",
-      "evento": "Teodora Kostovic vs. Weronika Falkowska",
-      "canales": [],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-04",
-      "hora": "13:30",
-      "zona": "Costa Rica",
-      "deporte": "Fútbol",
-      "liga": "Bundesliga",
-      "evento": "Bayern Munich vs. SC Paderborn 07",
-      "canales": [
-        "Fandango"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-04",
-      "hora": "13:45",
-      "zona": "Costa Rica",
-      "deporte": "Fútbol",
-      "liga": "Serie A",
-      "evento": "Bologna vs. AS Roma",
-      "canales": [
-        "Paramount+"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-04",
-      "hora": "13:45",
-      "zona": "Costa Rica",
-      "deporte": "Fútbol",
-      "liga": "Ligue 1",
-      "evento": "Toulouse vs. Paris Saint-Germain",
-      "canales": [
-        "beIn Sports"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-04",
-      "hora": "14:00",
-      "zona": "Costa Rica",
-      "deporte": "Fútbol",
-      "liga": "LaLiga",
-      "evento": "Alavés vs. Espanyol",
-      "canales": [
-        "ESPN Deportes",
-        "ESPN+"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
     {
       "fecha": "2026-12-04",
       "hora": "18:00",
@@ -247,74 +38,35 @@
       "zona": "Costa Rica",
       "deporte": "Tenis",
       "liga": "Tenis WTA",
+      "torneo": "Quito Open",
+      "categoria": "Women's Singles",
+      "evento": "Anastasia Zolotareva vs. Darja Semenistaja",
+      "canales": [],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-04",
+      "hora": "23:00",
+      "zona": "Costa Rica",
+      "deporte": "Tenis",
+      "liga": "Tenis WTA",
+      "torneo": "Quito Open",
+      "categoria": "Women's Singles",
+      "evento": "Ipek Oz vs. Laura Pigossi",
+      "canales": [],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-05",
+      "hora": "05:00",
+      "zona": "Costa Rica",
+      "deporte": "Tenis",
+      "liga": "Tenis WTA",
       "torneo": "Open Angers Loire Trélazé",
       "categoria": "Women's Doubles",
       "evento": "Elena Pridankina / Lara Salden vs. Madeleine Brooks / Dalayna Hewitt",
-      "canales": [],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-04",
-      "hora": "23:00",
-      "zona": "Costa Rica",
-      "deporte": "Tenis",
-      "liga": "Tenis WTA",
-      "torneo": "Open Angers Loire Trélazé",
-      "categoria": "Women's Doubles",
-      "evento": "TBD / TBD vs. Estelle Cascino / Nicole Fossa Huergo",
-      "canales": [],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-04",
-      "hora": "23:00",
-      "zona": "Costa Rica",
-      "deporte": "Tenis",
-      "liga": "Tenis WTA",
-      "torneo": "Open Angers Loire Trélazé",
-      "categoria": "Women's Singles",
-      "evento": "TBD vs. TBD",
-      "canales": [],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-04",
-      "hora": "23:00",
-      "zona": "Costa Rica",
-      "deporte": "Tenis",
-      "liga": "Tenis WTA",
-      "torneo": "Open Angers Loire Trélazé",
-      "categoria": "Women's Singles",
-      "evento": "TBD vs. TBD",
-      "canales": [],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-04",
-      "hora": "23:00",
-      "zona": "Costa Rica",
-      "deporte": "Tenis",
-      "liga": "Tenis WTA",
-      "torneo": "Quito Open",
-      "categoria": "Women's Singles",
-      "evento": "TBD vs. TBD",
-      "canales": [],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-04",
-      "hora": "23:00",
-      "zona": "Costa Rica",
-      "deporte": "Tenis",
-      "liga": "Tenis WTA",
-      "torneo": "Quito Open",
-      "categoria": "Women's Singles",
-      "evento": "TBD vs. TBD",
       "canales": [],
       "importante": false,
       "fuente": "ESPN"
@@ -329,6 +81,19 @@
       "canales": [
         "Peacock"
       ],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-05",
+      "hora": "06:30",
+      "zona": "Costa Rica",
+      "deporte": "Tenis",
+      "liga": "Tenis WTA",
+      "torneo": "Open Angers Loire Trélazé",
+      "categoria": "Women's Doubles",
+      "evento": "Lucija Ciric Bagaric / Angelica Moratelli vs. Estelle Cascino / Nicole Fossa Huergo",
+      "canales": [],
       "importante": false,
       "fuente": "ESPN"
     },
@@ -356,6 +121,19 @@
       "canales": [
         "Paramount+"
       ],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-05",
+      "hora": "08:00",
+      "zona": "Costa Rica",
+      "deporte": "Tenis",
+      "liga": "Tenis WTA",
+      "torneo": "Open Angers Loire Trélazé",
+      "categoria": "Women's Singles",
+      "evento": "Zhang Shuai vs. Aliona Falei",
+      "canales": [],
       "importante": false,
       "fuente": "ESPN"
     },
@@ -488,6 +266,19 @@
         "ESPN Deportes",
         "ESPN+"
       ],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-05",
+      "hora": "09:30",
+      "zona": "Costa Rica",
+      "deporte": "Tenis",
+      "liga": "Tenis WTA",
+      "torneo": "Open Angers Loire Trélazé",
+      "categoria": "Women's Singles",
+      "evento": "TBD vs. Clara Burel",
+      "canales": [],
       "importante": false,
       "fuente": "ESPN"
     },
@@ -676,6 +467,19 @@
       "zona": "Costa Rica",
       "deporte": "Tenis",
       "liga": "Tenis WTA",
+      "torneo": "Quito Open",
+      "categoria": "Women's Doubles",
+      "evento": "Laura Pigossi / Darja Semenistaja vs. TBD / TBD",
+      "canales": [],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-05",
+      "hora": "23:00",
+      "zona": "Costa Rica",
+      "deporte": "Tenis",
+      "liga": "Tenis WTA",
       "torneo": "Open Angers Loire Trélazé",
       "categoria": "Women's Singles",
       "evento": "TBD vs. TBD",
@@ -704,19 +508,6 @@
       "liga": "Tenis WTA",
       "torneo": "Quito Open",
       "categoria": "Women's Singles",
-      "evento": "TBD vs. TBD",
-      "canales": [],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-05",
-      "hora": "23:00",
-      "zona": "Costa Rica",
-      "deporte": "Tenis",
-      "liga": "Tenis WTA",
-      "torneo": "Quito Open",
-      "categoria": "Women's Doubles",
       "evento": "TBD vs. TBD",
       "canales": [],
       "importante": false,
@@ -1080,8 +871,7 @@
       "evento": "Indiana Pacers vs. Miami Heat",
       "canales": [
         "DAZN IND",
-        "NBCSN",
-        "Peacock"
+        "NBCSN"
       ],
       "importante": false,
       "fuente": "ESPN"
