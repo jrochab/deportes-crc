@@ -1,63 +1,10 @@
 {
   "version_script": "v7-espn-localia",
-  "actualizado": "2026-12-04T14:37:15.419425-06:00",
+  "actualizado": "2026-12-05T01:09:41.427931-06:00",
   "zona_horaria": "America/Costa_Rica",
-  "periodo_hasta": "2026-12-10",
-  "cantidad_eventos": 85,
+  "periodo_hasta": "2026-12-11",
+  "cantidad_eventos": 88,
   "eventos": [
-    {
-      "fecha": "2026-12-04",
-      "hora": "18:00",
-      "zona": "Costa Rica",
-      "deporte": "Baloncesto",
-      "liga": "NBA",
-      "evento": "Atlanta Hawks vs. Philadelphia 76ers",
-      "canales": [
-        "Prime Video"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-04",
-      "hora": "20:30",
-      "zona": "Costa Rica",
-      "deporte": "Baloncesto",
-      "liga": "NBA",
-      "evento": "Dallas Mavericks vs. San Antonio Spurs",
-      "canales": [
-        "DAZN SAS",
-        "Prime Video"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-04",
-      "hora": "23:00",
-      "zona": "Costa Rica",
-      "deporte": "Tenis",
-      "liga": "Tenis WTA",
-      "torneo": "Quito Open",
-      "categoria": "Women's Singles",
-      "evento": "Anastasia Zolotareva vs. Darja Semenistaja",
-      "canales": [],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-04",
-      "hora": "23:00",
-      "zona": "Costa Rica",
-      "deporte": "Tenis",
-      "liga": "Tenis WTA",
-      "torneo": "Quito Open",
-      "categoria": "Women's Singles",
-      "evento": "Ipek Oz vs. Laura Pigossi",
-      "canales": [],
-      "importante": false,
-      "fuente": "ESPN"
-    },
     {
       "fecha": "2026-12-05",
       "hora": "05:00",
@@ -275,9 +222,22 @@
       "zona": "Costa Rica",
       "deporte": "Tenis",
       "liga": "Tenis WTA",
+      "torneo": "Quito Open",
+      "categoria": "Women's Singles",
+      "evento": "Ipek Oz vs. Laura Pigossi",
+      "canales": [],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-05",
+      "hora": "09:30",
+      "zona": "Costa Rica",
+      "deporte": "Tenis",
+      "liga": "Tenis WTA",
       "torneo": "Open Angers Loire Trélazé",
       "categoria": "Women's Singles",
-      "evento": "TBD vs. Clara Burel",
+      "evento": "Teodora Kostovic vs. Clara Burel",
       "canales": [],
       "importante": false,
       "fuente": "ESPN"
@@ -299,10 +259,24 @@
       "fecha": "2026-12-05",
       "hora": "11:00",
       "zona": "Costa Rica",
+      "deporte": "Tenis",
+      "liga": "Tenis WTA",
+      "torneo": "Quito Open",
+      "categoria": "Women's Singles",
+      "evento": "Anastasia Zolotareva vs. Darja Semenistaja",
+      "canales": [],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-05",
+      "hora": "11:00",
+      "zona": "Costa Rica",
       "deporte": "Fútbol",
       "liga": "Serie A",
       "evento": "Frosinone vs. Internazionale",
       "canales": [
+        "CBS",
         "Paramount+"
       ],
       "importante": false,
@@ -346,6 +320,19 @@
         "ESPN Deportes",
         "ESPN+"
       ],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-05",
+      "hora": "12:30",
+      "zona": "Costa Rica",
+      "deporte": "Tenis",
+      "liga": "Tenis WTA",
+      "torneo": "Quito Open",
+      "categoria": "Women's Doubles",
+      "evento": "Laura Pigossi / Darja Semenistaja vs. Zhibek Kulambayeva / Valeriya Strakhova",
+      "canales": [],
       "importante": false,
       "fuente": "ESPN"
     },
@@ -458,19 +445,6 @@
       "canales": [
         "Prime Video"
       ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-05",
-      "hora": "23:00",
-      "zona": "Costa Rica",
-      "deporte": "Tenis",
-      "liga": "Tenis WTA",
-      "torneo": "Quito Open",
-      "categoria": "Women's Doubles",
-      "evento": "Laura Pigossi / Darja Semenistaja vs. TBD / TBD",
-      "canales": [],
       "importante": false,
       "fuente": "ESPN"
     },
@@ -1123,6 +1097,68 @@
       "evento": "LA Clippers vs. Houston Rockets",
       "canales": [
         "ClipperVision"
+      ],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-11",
+      "hora": "13:30",
+      "zona": "Costa Rica",
+      "deporte": "Fútbol",
+      "liga": "Bundesliga",
+      "evento": "Hamburg SV vs. Schalke 04",
+      "canales": [],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-11",
+      "hora": "13:45",
+      "zona": "Costa Rica",
+      "deporte": "Fútbol",
+      "liga": "Ligue 1",
+      "evento": "AJ Auxerre vs. Toulouse",
+      "canales": [],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-11",
+      "hora": "13:45",
+      "zona": "Costa Rica",
+      "deporte": "Fútbol",
+      "liga": "Serie A",
+      "evento": "Udinese vs. Frosinone",
+      "canales": [
+        "Paramount+"
+      ],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-11",
+      "hora": "14:00",
+      "zona": "Costa Rica",
+      "deporte": "Fútbol",
+      "liga": "LaLiga",
+      "evento": "Elche vs. Sevilla",
+      "canales": [
+        "ESPN Deportes",
+        "ESPN+"
+      ],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-11",
+      "hora": "19:00",
+      "zona": "Costa Rica",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "evento": "TBD vs. TBD",
+      "canales": [
+        "Prime Video"
       ],
       "importante": false,
       "fuente": "ESPN"
