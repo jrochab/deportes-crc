@@ -1,427 +1,10 @@
 {
   "version_script": "v7-espn-localia",
-  "actualizado": "2026-12-05T01:09:41.427931-06:00",
+  "actualizado": "2026-12-05T14:13:54.334248-06:00",
   "zona_horaria": "America/Costa_Rica",
   "periodo_hasta": "2026-12-11",
-  "cantidad_eventos": 88,
+  "cantidad_eventos": 56,
   "eventos": [
-    {
-      "fecha": "2026-12-05",
-      "hora": "05:00",
-      "zona": "Costa Rica",
-      "deporte": "Tenis",
-      "liga": "Tenis WTA",
-      "torneo": "Open Angers Loire Trélazé",
-      "categoria": "Women's Doubles",
-      "evento": "Elena Pridankina / Lara Salden vs. Madeleine Brooks / Dalayna Hewitt",
-      "canales": [],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-05",
-      "hora": "06:30",
-      "zona": "Costa Rica",
-      "deporte": "Fútbol",
-      "liga": "Premier League",
-      "evento": "Chelsea vs. Liverpool",
-      "canales": [
-        "Peacock"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-05",
-      "hora": "06:30",
-      "zona": "Costa Rica",
-      "deporte": "Tenis",
-      "liga": "Tenis WTA",
-      "torneo": "Open Angers Loire Trélazé",
-      "categoria": "Women's Doubles",
-      "evento": "Lucija Ciric Bagaric / Angelica Moratelli vs. Estelle Cascino / Nicole Fossa Huergo",
-      "canales": [],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-05",
-      "hora": "07:00",
-      "zona": "Costa Rica",
-      "deporte": "Fútbol",
-      "liga": "LaLiga",
-      "evento": "Racing Santander vs. Deportivo",
-      "canales": [
-        "ESPN Deportes",
-        "ESPN+"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-05",
-      "hora": "08:00",
-      "zona": "Costa Rica",
-      "deporte": "Fútbol",
-      "liga": "Serie A",
-      "evento": "Monza vs. Como",
-      "canales": [
-        "Paramount+"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-05",
-      "hora": "08:00",
-      "zona": "Costa Rica",
-      "deporte": "Tenis",
-      "liga": "Tenis WTA",
-      "torneo": "Open Angers Loire Trélazé",
-      "categoria": "Women's Singles",
-      "evento": "Zhang Shuai vs. Aliona Falei",
-      "canales": [],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-05",
-      "hora": "08:30",
-      "zona": "Costa Rica",
-      "deporte": "Fútbol",
-      "liga": "Bundesliga",
-      "evento": "1. FC Union Berlin vs. Hamburg SV",
-      "canales": [
-        "Fandango"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-05",
-      "hora": "08:30",
-      "zona": "Costa Rica",
-      "deporte": "Fútbol",
-      "liga": "Bundesliga",
-      "evento": "Bayer Leverkusen vs. Borussia Mönchengladbach",
-      "canales": [
-        "Fandango"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-05",
-      "hora": "08:30",
-      "zona": "Costa Rica",
-      "deporte": "Fútbol",
-      "liga": "Bundesliga",
-      "evento": "FC Augsburg vs. FC Cologne",
-      "canales": [
-        "Fandango"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-05",
-      "hora": "08:30",
-      "zona": "Costa Rica",
-      "deporte": "Fútbol",
-      "liga": "Bundesliga",
-      "evento": "RB Leipzig vs. Mainz",
-      "canales": [
-        "Fandango"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-05",
-      "hora": "08:30",
-      "zona": "Costa Rica",
-      "deporte": "Fútbol",
-      "liga": "Bundesliga",
-      "evento": "SC Freiburg vs. TSG Hoffenheim",
-      "canales": [
-        "Fandango"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-05",
-      "hora": "09:00",
-      "zona": "Costa Rica",
-      "deporte": "Fútbol",
-      "liga": "Premier League",
-      "evento": "AFC Bournemouth vs. Hull City",
-      "canales": [
-        "USA Net",
-        "Universo"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-05",
-      "hora": "09:00",
-      "zona": "Costa Rica",
-      "deporte": "Fútbol",
-      "liga": "Premier League",
-      "evento": "Aston Villa vs. Crystal Palace",
-      "canales": [
-        "Peacock"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-05",
-      "hora": "09:00",
-      "zona": "Costa Rica",
-      "deporte": "Fútbol",
-      "liga": "Premier League",
-      "evento": "Leeds United vs. Ipswich Town",
-      "canales": [
-        "Peacock"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-05",
-      "hora": "09:00",
-      "zona": "Costa Rica",
-      "deporte": "Fútbol",
-      "liga": "Premier League",
-      "evento": "Manchester United vs. Coventry City",
-      "canales": [
-        "Peacock"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-05",
-      "hora": "09:15",
-      "zona": "Costa Rica",
-      "deporte": "Fútbol",
-      "liga": "LaLiga",
-      "evento": "Rayo Vallecano vs. Levante",
-      "canales": [
-        "ESPN Deportes",
-        "ESPN+"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-05",
-      "hora": "09:30",
-      "zona": "Costa Rica",
-      "deporte": "Tenis",
-      "liga": "Tenis WTA",
-      "torneo": "Quito Open",
-      "categoria": "Women's Singles",
-      "evento": "Ipek Oz vs. Laura Pigossi",
-      "canales": [],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-05",
-      "hora": "09:30",
-      "zona": "Costa Rica",
-      "deporte": "Tenis",
-      "liga": "Tenis WTA",
-      "torneo": "Open Angers Loire Trélazé",
-      "categoria": "Women's Singles",
-      "evento": "Teodora Kostovic vs. Clara Burel",
-      "canales": [],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-05",
-      "hora": "10:15",
-      "zona": "Costa Rica",
-      "deporte": "Fútbol",
-      "liga": "Ligue 1",
-      "evento": "Lille vs. AJ Auxerre",
-      "canales": [
-        "beIn Sports"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-05",
-      "hora": "11:00",
-      "zona": "Costa Rica",
-      "deporte": "Tenis",
-      "liga": "Tenis WTA",
-      "torneo": "Quito Open",
-      "categoria": "Women's Singles",
-      "evento": "Anastasia Zolotareva vs. Darja Semenistaja",
-      "canales": [],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-05",
-      "hora": "11:00",
-      "zona": "Costa Rica",
-      "deporte": "Fútbol",
-      "liga": "Serie A",
-      "evento": "Frosinone vs. Internazionale",
-      "canales": [
-        "CBS",
-        "Paramount+"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-05",
-      "hora": "11:30",
-      "zona": "Costa Rica",
-      "deporte": "Fútbol",
-      "liga": "Bundesliga",
-      "evento": "Eintracht Frankfurt vs. Werder Bremen",
-      "canales": [
-        "Fandango"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-05",
-      "hora": "11:30",
-      "zona": "Costa Rica",
-      "deporte": "Fútbol",
-      "liga": "Premier League",
-      "evento": "Nottingham Forest vs. Brighton & Hove Albion",
-      "canales": [
-        "NBC",
-        "Universo"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-05",
-      "hora": "11:30",
-      "zona": "Costa Rica",
-      "deporte": "Fútbol",
-      "liga": "LaLiga",
-      "evento": "Villarreal vs. Real Sociedad",
-      "canales": [
-        "ESPN Deportes",
-        "ESPN+"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-05",
-      "hora": "12:30",
-      "zona": "Costa Rica",
-      "deporte": "Tenis",
-      "liga": "Tenis WTA",
-      "torneo": "Quito Open",
-      "categoria": "Women's Doubles",
-      "evento": "Laura Pigossi / Darja Semenistaja vs. Zhibek Kulambayeva / Valeriya Strakhova",
-      "canales": [],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-05",
-      "hora": "13:45",
-      "zona": "Costa Rica",
-      "deporte": "Fútbol",
-      "liga": "Ligue 1",
-      "evento": "AS Monaco vs. Angers",
-      "canales": [
-        "beIn Sports"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-05",
-      "hora": "13:45",
-      "zona": "Costa Rica",
-      "deporte": "Fútbol",
-      "liga": "Ligue 1",
-      "evento": "Lens vs. Le Havre AC",
-      "canales": [],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-05",
-      "hora": "13:45",
-      "zona": "Costa Rica",
-      "deporte": "Fútbol",
-      "liga": "Serie A",
-      "evento": "Napoli vs. Lecce",
-      "canales": [
-        "Paramount+"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-05",
-      "hora": "13:45",
-      "zona": "Costa Rica",
-      "deporte": "Fútbol",
-      "liga": "Ligue 1",
-      "evento": "Paris FC vs. Le Mans",
-      "canales": [],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-05",
-      "hora": "13:45",
-      "zona": "Costa Rica",
-      "deporte": "Fútbol",
-      "liga": "Ligue 1",
-      "evento": "Strasbourg vs. Lorient",
-      "canales": [],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-05",
-      "hora": "14:00",
-      "zona": "Costa Rica",
-      "deporte": "Fútbol",
-      "liga": "LaLiga",
-      "evento": "Barcelona vs. Celta Vigo",
-      "canales": [
-        "ESPN Deportes",
-        "ESPN+"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-05",
-      "hora": "14:00",
-      "zona": "Costa Rica",
-      "deporte": "Fútbol",
-      "liga": "Premier League",
-      "evento": "Brentford vs. Manchester City",
-      "canales": [
-        "Peacock"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
     {
       "fecha": "2026-12-05",
       "hora": "18:30",
@@ -454,35 +37,9 @@
       "zona": "Costa Rica",
       "deporte": "Tenis",
       "liga": "Tenis WTA",
-      "torneo": "Open Angers Loire Trélazé",
-      "categoria": "Women's Singles",
-      "evento": "TBD vs. TBD",
-      "canales": [],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-05",
-      "hora": "23:00",
-      "zona": "Costa Rica",
-      "deporte": "Tenis",
-      "liga": "Tenis WTA",
-      "torneo": "Open Angers Loire Trélazé",
-      "categoria": "Women's Doubles",
-      "evento": "TBD vs. TBD",
-      "canales": [],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-05",
-      "hora": "23:00",
-      "zona": "Costa Rica",
-      "deporte": "Tenis",
-      "liga": "Tenis WTA",
       "torneo": "Quito Open",
       "categoria": "Women's Singles",
-      "evento": "TBD vs. TBD",
+      "evento": "Darja Semenistaja vs. Ipek Oz",
       "canales": [],
       "importante": false,
       "fuente": "ESPN"
@@ -502,6 +59,19 @@
     },
     {
       "fecha": "2026-12-06",
+      "hora": "05:30",
+      "zona": "Costa Rica",
+      "deporte": "Tenis",
+      "liga": "Tenis WTA",
+      "torneo": "Open Angers Loire Trélazé",
+      "categoria": "Women's Doubles",
+      "evento": "Madeleine Brooks / Dalayna Hewitt vs. Lucija Ciric Bagaric / Angelica Moratelli",
+      "canales": [],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-06",
       "hora": "07:00",
       "zona": "Costa Rica",
       "deporte": "Fútbol",
@@ -511,6 +81,19 @@
         "ESPN Deportes",
         "ESPN+"
       ],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-06",
+      "hora": "08:00",
+      "zona": "Costa Rica",
+      "deporte": "Tenis",
+      "liga": "Tenis WTA",
+      "torneo": "Open Angers Loire Trélazé",
+      "categoria": "Women's Singles",
+      "evento": "Aliona Falei vs. Clara Burel",
+      "canales": [],
       "importante": false,
       "fuente": "ESPN"
     },
