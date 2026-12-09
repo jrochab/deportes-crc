@@ -1,36 +1,10 @@
 {
   "version_script": "v7-espn-localia",
-  "actualizado": "2026-12-08T11:59:13.963051-06:00",
+  "actualizado": "2026-12-08T21:38:05.656361-06:00",
   "zona_horaria": "America/Costa_Rica",
   "periodo_hasta": "2026-12-14",
-  "cantidad_eventos": 122,
+  "cantidad_eventos": 120,
   "eventos": [
-    {
-      "fecha": "2026-12-08",
-      "hora": "18:00",
-      "zona": "Costa Rica",
-      "deporte": "Baloncesto",
-      "liga": "NBA",
-      "evento": "Atlanta Hawks vs. Boston Celtics",
-      "canales": [
-        "Prime Video"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-08",
-      "hora": "20:30",
-      "zona": "Costa Rica",
-      "deporte": "Baloncesto",
-      "liga": "NBA",
-      "evento": "Memphis Grizzlies vs. San Antonio Spurs",
-      "canales": [
-        "Prime Video"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
     {
       "fecha": "2026-12-09",
       "hora": "07:00",
