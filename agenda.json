@@ -1,66 +1,13 @@
 {
   "version_script": "v7-espn-localia",
-  "actualizado": "2026-12-08T21:38:05.656361-06:00",
+  "actualizado": "2026-12-09T14:27:12.132195-06:00",
   "zona_horaria": "America/Costa_Rica",
-  "periodo_hasta": "2026-12-14",
-  "cantidad_eventos": 120,
+  "periodo_hasta": "2026-12-15",
+  "cantidad_eventos": 130,
   "eventos": [
     {
       "fecha": "2026-12-09",
-      "hora": "07:00",
-      "zona": "Costa Rica",
-      "deporte": "Tenis",
-      "liga": "Tenis ATP",
-      "torneo": "Next Gen ATP Finals",
-      "categoria": "Men's Singles",
-      "evento": "Pierluigi Basile vs. Moise Kouame",
-      "canales": [],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-09",
-      "hora": "08:30",
-      "zona": "Costa Rica",
-      "deporte": "Tenis",
-      "liga": "Tenis ATP",
-      "torneo": "Next Gen ATP Finals",
-      "categoria": "Men's Singles",
-      "evento": "Jan Kumstat vs. Rei Sakamoto",
-      "canales": [],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-09",
-      "hora": "12:30",
-      "zona": "Costa Rica",
-      "deporte": "Tenis",
-      "liga": "Tenis ATP",
-      "torneo": "Next Gen ATP Finals",
-      "categoria": "Men's Singles",
-      "evento": "Darwin Blanch vs. Federico Cina",
-      "canales": [],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-09",
-      "hora": "13:00",
-      "zona": "Costa Rica",
-      "deporte": "Fútbol",
-      "liga": "LaLiga",
-      "evento": "Rayo Vallecano vs. Athletic Club",
-      "canales": [
-        "ESPN Deportes",
-        "ESPN+"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-09",
-      "hora": "14:00",
+      "hora": "14:30",
       "zona": "Costa Rica",
       "deporte": "Tenis",
       "liga": "Tenis ATP",
@@ -382,7 +329,9 @@
       "deporte": "Fútbol",
       "liga": "Bundesliga",
       "evento": "Hamburg SV vs. Schalke 04",
-      "canales": [],
+      "canales": [
+        "USA Net"
+      ],
       "importante": false,
       "fuente": "ESPN"
     },
@@ -393,7 +342,9 @@
       "deporte": "Fútbol",
       "liga": "Ligue 1",
       "evento": "AJ Auxerre vs. Toulouse",
-      "canales": [],
+      "canales": [
+        "beIn Sports"
+      ],
       "importante": false,
       "fuente": "ESPN"
     },
@@ -430,7 +381,7 @@
       "zona": "Costa Rica",
       "deporte": "Baloncesto",
       "liga": "NBA",
-      "evento": "TBD vs. TBD",
+      "evento": "Boston Celtics vs. San Antonio Spurs",
       "canales": [
         "Prime Video"
       ],
@@ -471,7 +422,9 @@
       "deporte": "Fútbol",
       "liga": "Bundesliga",
       "evento": "Borussia Dortmund vs. FC Augsburg",
-      "canales": [],
+      "canales": [
+        "Fandango"
+      ],
       "importante": false,
       "fuente": "ESPN"
     },
@@ -482,7 +435,9 @@
       "deporte": "Fútbol",
       "liga": "Bundesliga",
       "evento": "FC Cologne vs. RB Leipzig",
-      "canales": [],
+      "canales": [
+        "Fandango"
+      ],
       "importante": false,
       "fuente": "ESPN"
     },
@@ -493,7 +448,9 @@
       "deporte": "Fútbol",
       "liga": "Bundesliga",
       "evento": "SC Paderborn 07 vs. SV Elversberg",
-      "canales": [],
+      "canales": [
+        "Fandango"
+      ],
       "importante": false,
       "fuente": "ESPN"
     },
@@ -504,7 +461,9 @@
       "deporte": "Fútbol",
       "liga": "Bundesliga",
       "evento": "VfB Stuttgart vs. 1. FC Union Berlin",
-      "canales": [],
+      "canales": [
+        "Fandango"
+      ],
       "importante": false,
       "fuente": "ESPN"
     },
@@ -562,7 +521,9 @@
       "deporte": "Fútbol",
       "liga": "Ligue 1",
       "evento": "Paris Saint-Germain vs. Paris FC",
-      "canales": [],
+      "canales": [
+        "beIn Sports"
+      ],
       "importante": false,
       "fuente": "ESPN"
     },
@@ -586,7 +547,9 @@
       "deporte": "Fútbol",
       "liga": "Bundesliga",
       "evento": "Borussia Mönchengladbach vs. Eintracht Frankfurt",
-      "canales": [],
+      "canales": [
+        "Fandango"
+      ],
       "importante": false,
       "fuente": "ESPN"
     },
@@ -622,7 +585,9 @@
       "deporte": "Fútbol",
       "liga": "Ligue 1",
       "evento": "Angers vs. Strasbourg",
-      "canales": [],
+      "canales": [
+        "beIn Sports"
+      ],
       "importante": false,
       "fuente": "ESPN"
     },
@@ -633,7 +598,9 @@
       "deporte": "Fútbol",
       "liga": "Ligue 1",
       "evento": "Brest vs. Troyes",
-      "canales": [],
+      "canales": [
+        "beIn Sports"
+      ],
       "importante": false,
       "fuente": "ESPN"
     },
@@ -657,7 +624,9 @@
       "deporte": "Fútbol",
       "liga": "Ligue 1",
       "evento": "Le Havre AC vs. Le Mans",
-      "canales": [],
+      "canales": [
+        "beIn Sports"
+      ],
       "importante": false,
       "fuente": "ESPN"
     },
@@ -668,7 +637,9 @@
       "deporte": "Fútbol",
       "liga": "Ligue 1",
       "evento": "Nice vs. Lens",
-      "canales": [],
+      "canales": [
+        "beIn Sports"
+      ],
       "importante": false,
       "fuente": "ESPN"
     },
@@ -862,7 +833,7 @@
       "liga": "Serie A",
       "evento": "Internazionale vs. Torino",
       "canales": [
-        "Paramount+"
+        "CBSSN"
       ],
       "importante": false,
       "fuente": "ESPN"
@@ -874,7 +845,9 @@
       "deporte": "Fútbol",
       "liga": "Ligue 1",
       "evento": "Lorient vs. Lille",
-      "canales": [],
+      "canales": [
+        "beIn Sports"
+      ],
       "importante": false,
       "fuente": "ESPN"
     },
@@ -896,7 +869,9 @@
       "deporte": "Fútbol",
       "liga": "Bundesliga",
       "evento": "Mainz vs. SC Freiburg",
-      "canales": [],
+      "canales": [
+        "Fandango"
+      ],
       "importante": false,
       "fuente": "ESPN"
     },
@@ -921,7 +896,9 @@
       "deporte": "Fútbol",
       "liga": "Ligue 1",
       "evento": "Stade Rennais vs. AS Monaco",
-      "canales": [],
+      "canales": [
+        "beIn Sports"
+      ],
       "importante": false,
       "fuente": "ESPN"
     },
@@ -943,7 +920,9 @@
       "deporte": "Fútbol",
       "liga": "Bundesliga",
       "evento": "TSG Hoffenheim vs. Bayern Munich",
-      "canales": [],
+      "canales": [
+        "Fandango"
+      ],
       "importante": false,
       "fuente": "ESPN"
     },
@@ -994,7 +973,9 @@
       "deporte": "Fútbol",
       "liga": "Bundesliga",
       "evento": "Werder Bremen vs. Bayer Leverkusen",
-      "canales": [],
+      "canales": [
+        "Fandango"
+      ],
       "importante": false,
       "fuente": "ESPN"
     },
@@ -1016,7 +997,9 @@
       "deporte": "Fútbol",
       "liga": "Ligue 1",
       "evento": "Lyon vs. Marseille",
-      "canales": [],
+      "canales": [
+        "beIn Sports"
+      ],
       "importante": false,
       "fuente": "ESPN"
     },
@@ -1529,6 +1512,188 @@
         "Spectrum Sports Net",
         "Spectrum Sports Net +"
       ],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-15",
+      "hora": "19:00",
+      "zona": "Costa Rica",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "evento": "Cleveland Cavaliers vs. San Antonio Spurs",
+      "canales": [
+        "NBC"
+      ],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-15",
+      "hora": "22:00",
+      "zona": "Costa Rica",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "evento": "Portland Trail Blazers vs. Denver Nuggets",
+      "canales": [
+        "NBC"
+      ],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-15",
+      "hora": "23:00",
+      "zona": "Costa Rica",
+      "deporte": "Tenis",
+      "liga": "Tenis WTA",
+      "torneo": "Open BLS de Limoges",
+      "categoria": "Women's Singles",
+      "evento": "TBD vs. TBD",
+      "canales": [],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-15",
+      "hora": "23:00",
+      "zona": "Costa Rica",
+      "deporte": "Tenis",
+      "liga": "Tenis WTA",
+      "torneo": "Open BLS de Limoges",
+      "categoria": "Women's Singles",
+      "evento": "TBD vs. TBD",
+      "canales": [],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-15",
+      "hora": "23:00",
+      "zona": "Costa Rica",
+      "deporte": "Tenis",
+      "liga": "Tenis WTA",
+      "torneo": "Open BLS de Limoges",
+      "categoria": "Women's Singles",
+      "evento": "TBD vs. TBD",
+      "canales": [],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-15",
+      "hora": "23:00",
+      "zona": "Costa Rica",
+      "deporte": "Tenis",
+      "liga": "Tenis WTA",
+      "torneo": "Open BLS de Limoges",
+      "categoria": "Women's Singles",
+      "evento": "TBD vs. TBD",
+      "canales": [],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-15",
+      "hora": "23:00",
+      "zona": "Costa Rica",
+      "deporte": "Tenis",
+      "liga": "Tenis WTA",
+      "torneo": "Open BLS de Limoges",
+      "categoria": "Women's Singles",
+      "evento": "TBD vs. TBD",
+      "canales": [],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-15",
+      "hora": "23:00",
+      "zona": "Costa Rica",
+      "deporte": "Tenis",
+      "liga": "Tenis WTA",
+      "torneo": "Open BLS de Limoges",
+      "categoria": "Women's Singles",
+      "evento": "TBD vs. TBD",
+      "canales": [],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-15",
+      "hora": "23:00",
+      "zona": "Costa Rica",
+      "deporte": "Tenis",
+      "liga": "Tenis WTA",
+      "torneo": "Open BLS de Limoges",
+      "categoria": "Women's Singles",
+      "evento": "TBD vs. TBD",
+      "canales": [],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-15",
+      "hora": "23:00",
+      "zona": "Costa Rica",
+      "deporte": "Tenis",
+      "liga": "Tenis WTA",
+      "torneo": "Open BLS de Limoges",
+      "categoria": "Women's Singles",
+      "evento": "TBD vs. TBD",
+      "canales": [],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-15",
+      "hora": "23:00",
+      "zona": "Costa Rica",
+      "deporte": "Tenis",
+      "liga": "Tenis WTA",
+      "torneo": "Open BLS de Limoges",
+      "categoria": "Women's Doubles",
+      "evento": "TBD vs. TBD",
+      "canales": [],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-15",
+      "hora": "23:00",
+      "zona": "Costa Rica",
+      "deporte": "Tenis",
+      "liga": "Tenis WTA",
+      "torneo": "Open BLS de Limoges",
+      "categoria": "Women's Doubles",
+      "evento": "TBD vs. TBD",
+      "canales": [],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-15",
+      "hora": "23:00",
+      "zona": "Costa Rica",
+      "deporte": "Tenis",
+      "liga": "Tenis WTA",
+      "torneo": "Open BLS de Limoges",
+      "categoria": "Women's Doubles",
+      "evento": "TBD vs. TBD",
+      "canales": [],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-15",
+      "hora": "23:00",
+      "zona": "Costa Rica",
+      "deporte": "Tenis",
+      "liga": "Tenis WTA",
+      "torneo": "Open BLS de Limoges",
+      "categoria": "Women's Doubles",
+      "evento": "TBD vs. TBD",
+      "canales": [],
       "importante": false,
       "fuente": "ESPN"
     }
