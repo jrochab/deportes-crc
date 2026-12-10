@@ -1,65 +1,13 @@
 {
   "version_script": "v7-espn-localia",
-  "actualizado": "2026-12-09T14:27:12.132195-06:00",
+  "actualizado": "2026-12-10T08:02:03.496539-06:00",
   "zona_horaria": "America/Costa_Rica",
-  "periodo_hasta": "2026-12-15",
-  "cantidad_eventos": 130,
+  "periodo_hasta": "2026-12-16",
+  "cantidad_eventos": 140,
   "eventos": [
     {
-      "fecha": "2026-12-09",
-      "hora": "14:30",
-      "zona": "Costa Rica",
-      "deporte": "Tenis",
-      "liga": "Tenis ATP",
-      "torneo": "Next Gen ATP Finals",
-      "categoria": "Men's Singles",
-      "evento": "Joel Josef Schwaerzler vs. Martin Landaluce",
-      "canales": [],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-09",
-      "hora": "20:00",
-      "zona": "Costa Rica",
-      "deporte": "Fútbol",
-      "liga": "Liga Promerica de Costa Rica",
-      "evento": "Alajuelense vs. Saprissa",
-      "canales": [
-        "FUTV"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-09",
-      "hora": "23:00",
-      "zona": "Costa Rica",
-      "deporte": "Tenis",
-      "liga": "Tenis ATP",
-      "torneo": "Next Gen ATP Finals",
-      "categoria": "Men's Singles",
-      "evento": "Darwin Blanch vs. Martin Landaluce",
-      "canales": [],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-09",
-      "hora": "23:00",
-      "zona": "Costa Rica",
-      "deporte": "Tenis",
-      "liga": "Tenis ATP",
-      "torneo": "Next Gen ATP Finals",
-      "categoria": "Men's Singles",
-      "evento": "Federico Cina vs. Martin Landaluce",
-      "canales": [],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-09",
-      "hora": "23:00",
+      "fecha": "2026-12-10",
+      "hora": "08:30",
       "zona": "Costa Rica",
       "deporte": "Tenis",
       "liga": "Tenis ATP",
@@ -71,21 +19,8 @@
       "fuente": "ESPN"
     },
     {
-      "fecha": "2026-12-09",
-      "hora": "23:00",
-      "zona": "Costa Rica",
-      "deporte": "Tenis",
-      "liga": "Tenis ATP",
-      "torneo": "Next Gen ATP Finals",
-      "categoria": "Men's Singles",
-      "evento": "Joel Josef Schwaerzler vs. Darwin Blanch",
-      "canales": [],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-09",
-      "hora": "23:00",
+      "fecha": "2026-12-10",
+      "hora": "12:30",
       "zona": "Costa Rica",
       "deporte": "Tenis",
       "liga": "Tenis ATP",
@@ -97,40 +32,14 @@
       "fuente": "ESPN"
     },
     {
-      "fecha": "2026-12-09",
-      "hora": "23:00",
+      "fecha": "2026-12-10",
+      "hora": "14:00",
       "zona": "Costa Rica",
       "deporte": "Tenis",
       "liga": "Tenis ATP",
       "torneo": "Next Gen ATP Finals",
       "categoria": "Men's Singles",
-      "evento": "Pierluigi Basile vs. Jan Kumstat",
-      "canales": [],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-09",
-      "hora": "23:00",
-      "zona": "Costa Rica",
-      "deporte": "Tenis",
-      "liga": "Tenis ATP",
-      "torneo": "Next Gen ATP Finals",
-      "categoria": "Men's Singles",
-      "evento": "Pierluigi Basile vs. Rei Sakamoto",
-      "canales": [],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-09",
-      "hora": "23:00",
-      "zona": "Costa Rica",
-      "deporte": "Tenis",
-      "liga": "Tenis ATP",
-      "torneo": "Next Gen ATP Finals",
-      "categoria": "Men's Singles",
-      "evento": "Rei Sakamoto vs. Moise Kouame",
+      "evento": "Darwin Blanch vs. Martin Landaluce",
       "canales": [],
       "importante": false,
       "fuente": "ESPN"
@@ -323,6 +232,58 @@
       "fuente": "ESPN"
     },
     {
+      "fecha": "2026-12-10",
+      "hora": "23:00",
+      "zona": "Costa Rica",
+      "deporte": "Tenis",
+      "liga": "Tenis ATP",
+      "torneo": "Next Gen ATP Finals",
+      "categoria": "Men's Singles",
+      "evento": "Federico Cina vs. Martin Landaluce",
+      "canales": [],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-10",
+      "hora": "23:00",
+      "zona": "Costa Rica",
+      "deporte": "Tenis",
+      "liga": "Tenis ATP",
+      "torneo": "Next Gen ATP Finals",
+      "categoria": "Men's Singles",
+      "evento": "Joel Josef Schwaerzler vs. Darwin Blanch",
+      "canales": [],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-10",
+      "hora": "23:00",
+      "zona": "Costa Rica",
+      "deporte": "Tenis",
+      "liga": "Tenis ATP",
+      "torneo": "Next Gen ATP Finals",
+      "categoria": "Men's Singles",
+      "evento": "Pierluigi Basile vs. Jan Kumstat",
+      "canales": [],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-10",
+      "hora": "23:00",
+      "zona": "Costa Rica",
+      "deporte": "Tenis",
+      "liga": "Tenis ATP",
+      "torneo": "Next Gen ATP Finals",
+      "categoria": "Men's Singles",
+      "evento": "Rei Sakamoto vs. Moise Kouame",
+      "canales": [],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
       "fecha": "2026-12-11",
       "hora": "13:30",
       "zona": "Costa Rica",
@@ -474,7 +435,9 @@
       "deporte": "Fútbol",
       "liga": "Premier League",
       "evento": "Fulham vs. Brentford",
-      "canales": [],
+      "canales": [
+        "Peacock"
+      ],
       "importante": false,
       "fuente": "ESPN"
     },
@@ -485,7 +448,9 @@
       "deporte": "Fútbol",
       "liga": "Premier League",
       "evento": "Ipswich Town vs. Newcastle United",
-      "canales": [],
+      "canales": [
+        "Peacock"
+      ],
       "importante": false,
       "fuente": "ESPN"
     },
@@ -496,7 +461,10 @@
       "deporte": "Fútbol",
       "liga": "Premier League",
       "evento": "Liverpool vs. Leeds United",
-      "canales": [],
+      "canales": [
+        "Tele",
+        "USA Net"
+      ],
       "importante": false,
       "fuente": "ESPN"
     },
@@ -560,7 +528,10 @@
       "deporte": "Fútbol",
       "liga": "Premier League",
       "evento": "Manchester City vs. Chelsea",
-      "canales": [],
+      "canales": [
+        "NBC",
+        "Tele"
+      ],
       "importante": false,
       "fuente": "ESPN"
     },
@@ -585,9 +556,7 @@
       "deporte": "Fútbol",
       "liga": "Ligue 1",
       "evento": "Angers vs. Strasbourg",
-      "canales": [
-        "beIn Sports"
-      ],
+      "canales": [],
       "importante": false,
       "fuente": "ESPN"
     },
@@ -598,9 +567,7 @@
       "deporte": "Fútbol",
       "liga": "Ligue 1",
       "evento": "Brest vs. Troyes",
-      "canales": [
-        "beIn Sports"
-      ],
+      "canales": [],
       "importante": false,
       "fuente": "ESPN"
     },
@@ -624,9 +591,7 @@
       "deporte": "Fútbol",
       "liga": "Ligue 1",
       "evento": "Le Havre AC vs. Le Mans",
-      "canales": [
-        "beIn Sports"
-      ],
+      "canales": [],
       "importante": false,
       "fuente": "ESPN"
     },
@@ -810,7 +775,9 @@
       "deporte": "Fútbol",
       "liga": "Premier League",
       "evento": "Arsenal vs. AFC Bournemouth",
-      "canales": [],
+      "canales": [
+        "Peacock"
+      ],
       "importante": false,
       "fuente": "ESPN"
     },
@@ -821,7 +788,9 @@
       "deporte": "Fútbol",
       "liga": "Premier League",
       "evento": "Brighton & Hove Albion vs. Everton",
-      "canales": [],
+      "canales": [
+        "USA Net"
+      ],
       "importante": false,
       "fuente": "ESPN"
     },
@@ -833,7 +802,8 @@
       "liga": "Serie A",
       "evento": "Internazionale vs. Torino",
       "canales": [
-        "CBSSN"
+        "CBSSN",
+        "Paramount+"
       ],
       "importante": false,
       "fuente": "ESPN"
@@ -858,7 +828,9 @@
       "deporte": "Fútbol",
       "liga": "Premier League",
       "evento": "Sunderland vs. Nottingham Forest",
-      "canales": [],
+      "canales": [
+        "Peacock"
+      ],
       "importante": false,
       "fuente": "ESPN"
     },
@@ -896,9 +868,7 @@
       "deporte": "Fútbol",
       "liga": "Ligue 1",
       "evento": "Stade Rennais vs. AS Monaco",
-      "canales": [
-        "beIn Sports"
-      ],
+      "canales": [],
       "importante": false,
       "fuente": "ESPN"
     },
@@ -909,7 +879,10 @@
       "deporte": "Fútbol",
       "liga": "Premier League",
       "evento": "Coventry City vs. Aston Villa",
-      "canales": [],
+      "canales": [
+        "USA Net",
+        "Universo"
+      ],
       "importante": false,
       "fuente": "ESPN"
     },
@@ -986,7 +959,9 @@
       "deporte": "Fútbol",
       "liga": "Premier League",
       "evento": "Crystal Palace vs. Manchester United",
-      "canales": [],
+      "canales": [
+        "USA Net"
+      ],
       "importante": false,
       "fuente": "ESPN"
     },
@@ -1364,7 +1339,10 @@
       "deporte": "Fútbol",
       "liga": "Premier League",
       "evento": "Hull City vs. Tottenham Hotspur",
-      "canales": [],
+      "canales": [
+        "USA Net",
+        "Universo"
+      ],
       "importante": false,
       "fuente": "ESPN"
     },
@@ -1694,6 +1672,184 @@
       "categoria": "Women's Doubles",
       "evento": "TBD vs. TBD",
       "canales": [],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-16",
+      "hora": "18:00",
+      "zona": "Costa Rica",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "evento": "Boston Celtics vs. Washington Wizards",
+      "canales": [
+        "ESPN",
+        "MNMT"
+      ],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-16",
+      "hora": "18:00",
+      "zona": "Costa Rica",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "evento": "Charlotte Hornets vs. LA Clippers",
+      "canales": [
+        "ClipperVision"
+      ],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-16",
+      "hora": "18:00",
+      "zona": "Costa Rica",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "evento": "Detroit Pistons vs. Phoenix Suns",
+      "canales": [
+        "Arizona's Family 3TV",
+        "Suns Live"
+      ],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-16",
+      "hora": "18:00",
+      "zona": "Costa Rica",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "evento": "Indiana Pacers vs. Golden State Warriors",
+      "canales": [
+        "DAZN IND"
+      ],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-16",
+      "hora": "18:00",
+      "zona": "Costa Rica",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "evento": "Orlando Magic vs. Cleveland Cavaliers",
+      "canales": [
+        "DAZN CLE"
+      ],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-16",
+      "hora": "18:30",
+      "zona": "Costa Rica",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "evento": "Brooklyn Nets vs. Dallas Mavericks",
+      "canales": [
+        "DAZN (YES)",
+        "KFAA-TV",
+        "MavsTV"
+      ],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-16",
+      "hora": "18:30",
+      "zona": "Costa Rica",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "evento": "Toronto Raptors vs. San Antonio Spurs",
+      "canales": [
+        "DAZN SAS"
+      ],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-16",
+      "hora": "19:00",
+      "zona": "Costa Rica",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "evento": "Chicago Bulls vs. Utah Jazz",
+      "canales": [
+        "Jazz+",
+        "KJZZ-TV"
+      ],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-16",
+      "hora": "19:00",
+      "zona": "Costa Rica",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "evento": "Memphis Grizzlies vs. Miami Heat",
+      "canales": [],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-16",
+      "hora": "19:00",
+      "zona": "Costa Rica",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "evento": "New Orleans Pelicans vs. New York Knicks",
+      "canales": [
+        "GCSEN",
+        "Pelicans.com"
+      ],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-16",
+      "hora": "19:00",
+      "zona": "Costa Rica",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "evento": "Oklahoma City Thunder vs. Sacramento Kings",
+      "canales": [
+        "KSBI",
+        "Thunder App"
+      ],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-16",
+      "hora": "19:30",
+      "zona": "Costa Rica",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "evento": "Houston Rockets vs. Milwaukee Bucks",
+      "canales": [
+        "Bucks App",
+        "MyMi"
+      ],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-16",
+      "hora": "20:30",
+      "zona": "Costa Rica",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "evento": "Minnesota Timberwolves vs. Los Angeles Lakers",
+      "canales": [
+        "DAZN MIN",
+        "ESPN",
+        "Spectrum Sports Net",
+        "Spectrum Sports Net +"
+      ],
       "importante": false,
       "fuente": "ESPN"
     }
