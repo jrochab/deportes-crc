@@ -1,128 +1,10 @@
 {
   "version_script": "v7-espn-localia",
-  "actualizado": "2026-12-11T03:04:29.211321-06:00",
+  "actualizado": "2026-12-11T23:39:10.451724-06:00",
   "zona_horaria": "America/Costa_Rica",
   "periodo_hasta": "2026-12-17",
-  "cantidad_eventos": 132,
+  "cantidad_eventos": 125,
   "eventos": [
-    {
-      "fecha": "2026-12-11",
-      "hora": "07:00",
-      "zona": "Costa Rica",
-      "deporte": "Tenis",
-      "liga": "Tenis ATP",
-      "torneo": "Next Gen ATP Finals",
-      "categoria": "Men's Singles",
-      "evento": "Pierluigi Basile vs. Jan Kumstat",
-      "canales": [],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-11",
-      "hora": "08:30",
-      "zona": "Costa Rica",
-      "deporte": "Tenis",
-      "liga": "Tenis ATP",
-      "torneo": "Next Gen ATP Finals",
-      "categoria": "Men's Singles",
-      "evento": "Rei Sakamoto vs. Moise Kouame",
-      "canales": [],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-11",
-      "hora": "12:30",
-      "zona": "Costa Rica",
-      "deporte": "Tenis",
-      "liga": "Tenis ATP",
-      "torneo": "Next Gen ATP Finals",
-      "categoria": "Men's Singles",
-      "evento": "Federico Cina vs. Martin Landaluce",
-      "canales": [],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-11",
-      "hora": "13:30",
-      "zona": "Costa Rica",
-      "deporte": "Fútbol",
-      "liga": "Bundesliga",
-      "evento": "Hamburg SV vs. Schalke 04",
-      "canales": [
-        "USA Net"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-11",
-      "hora": "13:45",
-      "zona": "Costa Rica",
-      "deporte": "Fútbol",
-      "liga": "Ligue 1",
-      "evento": "AJ Auxerre vs. Toulouse",
-      "canales": [
-        "beIn Sports"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-11",
-      "hora": "13:45",
-      "zona": "Costa Rica",
-      "deporte": "Fútbol",
-      "liga": "Serie A",
-      "evento": "Udinese vs. Frosinone",
-      "canales": [
-        "Paramount+"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-11",
-      "hora": "14:00",
-      "zona": "Costa Rica",
-      "deporte": "Fútbol",
-      "liga": "LaLiga",
-      "evento": "Elche vs. Sevilla",
-      "canales": [
-        "ESPN Deportes",
-        "ESPN+"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-11",
-      "hora": "14:00",
-      "zona": "Costa Rica",
-      "deporte": "Tenis",
-      "liga": "Tenis ATP",
-      "torneo": "Next Gen ATP Finals",
-      "categoria": "Men's Singles",
-      "evento": "Joel Josef Schwaerzler vs. Darwin Blanch",
-      "canales": [],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-11",
-      "hora": "19:00",
-      "zona": "Costa Rica",
-      "deporte": "Baloncesto",
-      "liga": "NBA",
-      "evento": "Boston Celtics vs. San Antonio Spurs",
-      "canales": [
-        "Prime Video"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
     {
       "fecha": "2026-12-12",
       "hora": "07:00",
@@ -320,6 +202,32 @@
         "ESPN Deportes",
         "ESPN+"
       ],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-12",
+      "hora": "12:00",
+      "zona": "Costa Rica",
+      "deporte": "Tenis",
+      "liga": "Tenis ATP",
+      "torneo": "Next Gen ATP Finals",
+      "categoria": "Men's Singles",
+      "evento": "Rei Sakamoto vs. Martin Landaluce",
+      "canales": [],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-12",
+      "hora": "13:30",
+      "zona": "Costa Rica",
+      "deporte": "Tenis",
+      "liga": "Tenis ATP",
+      "torneo": "Next Gen ATP Finals",
+      "categoria": "Men's Singles",
+      "evento": "Darwin Blanch vs. Jan Kumstat",
+      "canales": [],
       "importante": false,
       "fuente": "ESPN"
     },
