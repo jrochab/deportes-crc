@@ -1,309 +1,10 @@
 {
   "version_script": "v7-espn-localia",
-  "actualizado": "2026-12-11T23:39:10.451724-06:00",
+  "actualizado": "2026-12-12T15:55:05.684761-06:00",
   "zona_horaria": "America/Costa_Rica",
-  "periodo_hasta": "2026-12-17",
-  "cantidad_eventos": 125,
+  "periodo_hasta": "2026-12-18",
+  "cantidad_eventos": 122,
   "eventos": [
-    {
-      "fecha": "2026-12-12",
-      "hora": "07:00",
-      "zona": "Costa Rica",
-      "deporte": "Fútbol",
-      "liga": "LaLiga",
-      "evento": "Levante vs. Alavés",
-      "canales": [
-        "ESPN Deportes",
-        "ESPN+"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-12",
-      "hora": "08:00",
-      "zona": "Costa Rica",
-      "deporte": "Fútbol",
-      "liga": "Serie A",
-      "evento": "Cagliari vs. Venezia",
-      "canales": [
-        "Paramount+"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-12",
-      "hora": "08:30",
-      "zona": "Costa Rica",
-      "deporte": "Fútbol",
-      "liga": "Bundesliga",
-      "evento": "Borussia Dortmund vs. FC Augsburg",
-      "canales": [
-        "Fandango"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-12",
-      "hora": "08:30",
-      "zona": "Costa Rica",
-      "deporte": "Fútbol",
-      "liga": "Bundesliga",
-      "evento": "FC Cologne vs. RB Leipzig",
-      "canales": [
-        "Fandango"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-12",
-      "hora": "08:30",
-      "zona": "Costa Rica",
-      "deporte": "Fútbol",
-      "liga": "Bundesliga",
-      "evento": "SC Paderborn 07 vs. SV Elversberg",
-      "canales": [
-        "Fandango"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-12",
-      "hora": "08:30",
-      "zona": "Costa Rica",
-      "deporte": "Fútbol",
-      "liga": "Bundesliga",
-      "evento": "VfB Stuttgart vs. 1. FC Union Berlin",
-      "canales": [
-        "Fandango"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-12",
-      "hora": "09:00",
-      "zona": "Costa Rica",
-      "deporte": "Fútbol",
-      "liga": "Premier League",
-      "evento": "Fulham vs. Brentford",
-      "canales": [
-        "Peacock"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-12",
-      "hora": "09:00",
-      "zona": "Costa Rica",
-      "deporte": "Fútbol",
-      "liga": "Premier League",
-      "evento": "Ipswich Town vs. Newcastle United",
-      "canales": [
-        "Peacock"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-12",
-      "hora": "09:00",
-      "zona": "Costa Rica",
-      "deporte": "Fútbol",
-      "liga": "Premier League",
-      "evento": "Liverpool vs. Leeds United",
-      "canales": [
-        "Tele",
-        "USA Net"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-12",
-      "hora": "09:15",
-      "zona": "Costa Rica",
-      "deporte": "Fútbol",
-      "liga": "LaLiga",
-      "evento": "Villarreal vs. Rayo Vallecano",
-      "canales": [
-        "ESPN Deportes",
-        "ESPN+"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-12",
-      "hora": "10:15",
-      "zona": "Costa Rica",
-      "deporte": "Fútbol",
-      "liga": "Ligue 1",
-      "evento": "Paris Saint-Germain vs. Paris FC",
-      "canales": [
-        "beIn Sports"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-12",
-      "hora": "11:00",
-      "zona": "Costa Rica",
-      "deporte": "Fútbol",
-      "liga": "Serie A",
-      "evento": "Lecce vs. Sassuolo",
-      "canales": [
-        "Paramount+"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-12",
-      "hora": "11:30",
-      "zona": "Costa Rica",
-      "deporte": "Fútbol",
-      "liga": "Bundesliga",
-      "evento": "Borussia Mönchengladbach vs. Eintracht Frankfurt",
-      "canales": [
-        "Fandango"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-12",
-      "hora": "11:30",
-      "zona": "Costa Rica",
-      "deporte": "Fútbol",
-      "liga": "Premier League",
-      "evento": "Manchester City vs. Chelsea",
-      "canales": [
-        "NBC",
-        "Tele"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-12",
-      "hora": "11:30",
-      "zona": "Costa Rica",
-      "deporte": "Fútbol",
-      "liga": "LaLiga",
-      "evento": "Málaga vs. Barcelona",
-      "canales": [
-        "ESPN Deportes",
-        "ESPN+"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-12",
-      "hora": "12:00",
-      "zona": "Costa Rica",
-      "deporte": "Tenis",
-      "liga": "Tenis ATP",
-      "torneo": "Next Gen ATP Finals",
-      "categoria": "Men's Singles",
-      "evento": "Rei Sakamoto vs. Martin Landaluce",
-      "canales": [],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-12",
-      "hora": "13:30",
-      "zona": "Costa Rica",
-      "deporte": "Tenis",
-      "liga": "Tenis ATP",
-      "torneo": "Next Gen ATP Finals",
-      "categoria": "Men's Singles",
-      "evento": "Darwin Blanch vs. Jan Kumstat",
-      "canales": [],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-12",
-      "hora": "13:45",
-      "zona": "Costa Rica",
-      "deporte": "Fútbol",
-      "liga": "Ligue 1",
-      "evento": "Angers vs. Strasbourg",
-      "canales": [],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-12",
-      "hora": "13:45",
-      "zona": "Costa Rica",
-      "deporte": "Fútbol",
-      "liga": "Ligue 1",
-      "evento": "Brest vs. Troyes",
-      "canales": [],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-12",
-      "hora": "13:45",
-      "zona": "Costa Rica",
-      "deporte": "Fútbol",
-      "liga": "Serie A",
-      "evento": "Como vs. Bologna",
-      "canales": [
-        "Paramount+"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-12",
-      "hora": "13:45",
-      "zona": "Costa Rica",
-      "deporte": "Fútbol",
-      "liga": "Ligue 1",
-      "evento": "Le Havre AC vs. Le Mans",
-      "canales": [],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-12",
-      "hora": "13:45",
-      "zona": "Costa Rica",
-      "deporte": "Fútbol",
-      "liga": "Ligue 1",
-      "evento": "Nice vs. Lens",
-      "canales": [
-        "beIn Sports"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-12",
-      "hora": "14:00",
-      "zona": "Costa Rica",
-      "deporte": "Fútbol",
-      "liga": "LaLiga",
-      "evento": "Real Betis vs. Racing Santander",
-      "canales": [
-        "ESPN Deportes",
-        "ESPN+"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
     {
       "fecha": "2026-12-12",
       "hora": "16:00",
@@ -425,6 +126,32 @@
     },
     {
       "fecha": "2026-12-13",
+      "hora": "03:30",
+      "zona": "Costa Rica",
+      "deporte": "Tenis",
+      "liga": "Tenis WTA",
+      "torneo": "Open BLS de Limoges",
+      "categoria": "Women's Singles",
+      "evento": "Min Liu vs. Aneta Kucmova",
+      "canales": [],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-13",
+      "hora": "05:00",
+      "zona": "Costa Rica",
+      "deporte": "Tenis",
+      "liga": "Tenis WTA",
+      "torneo": "Open BLS de Limoges",
+      "categoria": "Women's Singles",
+      "evento": "Liv Boulard vs. Mina Hodzic",
+      "canales": [],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-13",
       "hora": "05:30",
       "zona": "Costa Rica",
       "deporte": "Fútbol",
@@ -433,6 +160,19 @@
       "canales": [
         "Paramount+"
       ],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-13",
+      "hora": "06:30",
+      "zona": "Costa Rica",
+      "deporte": "Tenis",
+      "liga": "Tenis WTA",
+      "torneo": "Open BLS de Limoges",
+      "categoria": "Women's Singles",
+      "evento": "Ekaterina Kazionova vs. Aneta Laboutkova",
+      "canales": [],
       "importante": false,
       "fuente": "ESPN"
     },
@@ -518,6 +258,19 @@
     },
     {
       "fecha": "2026-12-13",
+      "hora": "08:00",
+      "zona": "Costa Rica",
+      "deporte": "Tenis",
+      "liga": "Tenis WTA",
+      "torneo": "Open BLS de Limoges",
+      "categoria": "Women's Singles",
+      "evento": "Tina Nadine Smith vs. Diana Martynov",
+      "canales": [],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-13",
       "hora": "08:30",
       "zona": "Costa Rica",
       "deporte": "Fútbol",
@@ -540,6 +293,19 @@
         "ESPN Deportes",
         "ESPN+"
       ],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-13",
+      "hora": "10:00",
+      "zona": "Costa Rica",
+      "deporte": "Tenis",
+      "liga": "Tenis ATP",
+      "torneo": "Next Gen ATP Finals",
+      "categoria": "Men's Singles",
+      "evento": "Darwin Blanch vs. Martin Landaluce",
+      "canales": [],
       "importante": false,
       "fuente": "ESPN"
     },
@@ -774,7 +540,7 @@
       "liga": "Tenis WTA",
       "torneo": "Open BLS de Limoges",
       "categoria": "Women's Singles",
-      "evento": "TBD vs. TBD",
+      "evento": "Ekaterine Gorgodze vs. Samira De Stefano",
       "canales": [],
       "importante": false,
       "fuente": "ESPN"
@@ -787,7 +553,7 @@
       "liga": "Tenis WTA",
       "torneo": "Open BLS de Limoges",
       "categoria": "Women's Singles",
-      "evento": "TBD vs. TBD",
+      "evento": "Elsa Jacquemot vs. Sara Sorribes Tormo",
       "canales": [],
       "importante": false,
       "fuente": "ESPN"
@@ -800,7 +566,7 @@
       "liga": "Tenis WTA",
       "torneo": "Open BLS de Limoges",
       "categoria": "Women's Singles",
-      "evento": "TBD vs. TBD",
+      "evento": "Gina Feistel vs. Greet Minnen",
       "canales": [],
       "importante": false,
       "fuente": "ESPN"
@@ -813,7 +579,7 @@
       "liga": "Tenis WTA",
       "torneo": "Open BLS de Limoges",
       "categoria": "Women's Singles",
-      "evento": "TBD vs. TBD",
+      "evento": "Jessika Ponchet vs. Amandine Monnot",
       "canales": [],
       "importante": false,
       "fuente": "ESPN"
@@ -826,7 +592,7 @@
       "liga": "Tenis WTA",
       "torneo": "Open BLS de Limoges",
       "categoria": "Women's Singles",
-      "evento": "TBD vs. TBD",
+      "evento": "Jil Teichmann vs. Alice Tubello",
       "canales": [],
       "importante": false,
       "fuente": "ESPN"
@@ -839,7 +605,7 @@
       "liga": "Tenis WTA",
       "torneo": "Open BLS de Limoges",
       "categoria": "Women's Singles",
-      "evento": "TBD vs. TBD",
+      "evento": "Julia Avdeeva vs. Zhang Shuai",
       "canales": [],
       "importante": false,
       "fuente": "ESPN"
@@ -852,7 +618,7 @@
       "liga": "Tenis WTA",
       "torneo": "Open BLS de Limoges",
       "categoria": "Women's Singles",
-      "evento": "TBD vs. TBD",
+      "evento": "Lucie Nguyen Tan vs. Joanna Garland",
       "canales": [],
       "importante": false,
       "fuente": "ESPN"
@@ -865,7 +631,7 @@
       "liga": "Tenis WTA",
       "torneo": "Open BLS de Limoges",
       "categoria": "Women's Singles",
-      "evento": "TBD vs. TBD",
+      "evento": "Lucrezia Stefanini vs. Jenny Lim",
       "canales": [],
       "importante": false,
       "fuente": "ESPN"
@@ -878,7 +644,7 @@
       "liga": "Tenis WTA",
       "torneo": "Open BLS de Limoges",
       "categoria": "Women's Singles",
-      "evento": "TBD vs. TBD",
+      "evento": "Maria Timofeeva vs. Emma Lene",
       "canales": [],
       "importante": false,
       "fuente": "ESPN"
@@ -891,7 +657,7 @@
       "liga": "Tenis WTA",
       "torneo": "Open BLS de Limoges",
       "categoria": "Women's Singles",
-      "evento": "TBD vs. TBD",
+      "evento": "Polina Iatcenko vs. Mia Ristic",
       "canales": [],
       "importante": false,
       "fuente": "ESPN"
@@ -904,7 +670,7 @@
       "liga": "Tenis WTA",
       "torneo": "Open BLS de Limoges",
       "categoria": "Women's Singles",
-      "evento": "TBD vs. TBD",
+      "evento": "TBD vs. Berfu Cengiz",
       "canales": [],
       "importante": false,
       "fuente": "ESPN"
@@ -917,7 +683,7 @@
       "liga": "Tenis WTA",
       "torneo": "Open BLS de Limoges",
       "categoria": "Women's Singles",
-      "evento": "TBD vs. TBD",
+      "evento": "TBD vs. Lisa Pigato",
       "canales": [],
       "importante": false,
       "fuente": "ESPN"
@@ -930,7 +696,7 @@
       "liga": "Tenis WTA",
       "torneo": "Open BLS de Limoges",
       "categoria": "Women's Singles",
-      "evento": "TBD vs. TBD",
+      "evento": "TBD vs. Mariam Bolkvadze",
       "canales": [],
       "importante": false,
       "fuente": "ESPN"
@@ -943,7 +709,7 @@
       "liga": "Tenis WTA",
       "torneo": "Open BLS de Limoges",
       "categoria": "Women's Singles",
-      "evento": "TBD vs. TBD",
+      "evento": "Tamara Korpatsch vs. Anna-Lena Friedsam",
       "canales": [],
       "importante": false,
       "fuente": "ESPN"
@@ -956,7 +722,7 @@
       "liga": "Tenis WTA",
       "torneo": "Open BLS de Limoges",
       "categoria": "Women's Singles",
-      "evento": "TBD vs. TBD",
+      "evento": "Vendula Valdmannova vs. TBD",
       "canales": [],
       "importante": false,
       "fuente": "ESPN"
@@ -969,7 +735,7 @@
       "liga": "Tenis WTA",
       "torneo": "Open BLS de Limoges",
       "categoria": "Women's Singles",
-      "evento": "TBD vs. TBD",
+      "evento": "Weronika Falkowska vs. Ekaterina Alexandrova",
       "canales": [],
       "importante": false,
       "fuente": "ESPN"
@@ -1649,6 +1415,206 @@
       "categoria": "Women's Doubles",
       "evento": "TBD vs. TBD",
       "canales": [],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-18",
+      "hora": "11:30",
+      "zona": "Costa Rica",
+      "deporte": "Fútbol",
+      "liga": "Serie A",
+      "evento": "Frosinone vs. Lazio",
+      "canales": [
+        "Paramount+"
+      ],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-18",
+      "hora": "13:30",
+      "zona": "Costa Rica",
+      "deporte": "Fútbol",
+      "liga": "Bundesliga",
+      "evento": "Bayern Munich vs. Werder Bremen",
+      "canales": [
+        "Fandango"
+      ],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-18",
+      "hora": "13:45",
+      "zona": "Costa Rica",
+      "deporte": "Fútbol",
+      "liga": "Serie A",
+      "evento": "Lecce vs. Internazionale",
+      "canales": [
+        "Paramount+"
+      ],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-18",
+      "hora": "18:00",
+      "zona": "Costa Rica",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "evento": "Charlotte Hornets vs. Oklahoma City Thunder",
+      "canales": [
+        "KSBI",
+        "Thunder App"
+      ],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-18",
+      "hora": "18:00",
+      "zona": "Costa Rica",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "evento": "Toronto Raptors vs. Golden State Warriors",
+      "canales": [
+        "Prime Video"
+      ],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-18",
+      "hora": "18:00",
+      "zona": "Costa Rica",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "evento": "Washington Wizards vs. New York Knicks",
+      "canales": [
+        "MNMT"
+      ],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-18",
+      "hora": "18:30",
+      "zona": "Costa Rica",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "evento": "Boston Celtics vs. Utah Jazz",
+      "canales": [
+        "Jazz+",
+        "KJZZ-TV"
+      ],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-18",
+      "hora": "18:30",
+      "zona": "Costa Rica",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "evento": "Brooklyn Nets vs. Orlando Magic",
+      "canales": [
+        "DAZN (YES)"
+      ],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-18",
+      "hora": "18:30",
+      "zona": "Costa Rica",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "evento": "Detroit Pistons vs. Cleveland Cavaliers",
+      "canales": [],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-18",
+      "hora": "19:00",
+      "zona": "Costa Rica",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "evento": "Memphis Grizzlies vs. Houston Rockets",
+      "canales": [
+        "DAZN MEM"
+      ],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-18",
+      "hora": "19:00",
+      "zona": "Costa Rica",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "evento": "Miami Heat vs. LA Clippers",
+      "canales": [
+        "ClipperVision"
+      ],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-18",
+      "hora": "19:00",
+      "zona": "Costa Rica",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "evento": "Milwaukee Bucks vs. Phoenix Suns",
+      "canales": [
+        "Arizona's Family 3TV",
+        "Bucks App",
+        "MyMi",
+        "Suns Live"
+      ],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-18",
+      "hora": "19:00",
+      "zona": "Costa Rica",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "evento": "Minnesota Timberwolves vs. Los Angeles Lakers",
+      "canales": [
+        "Spectrum Sports Net",
+        "Spectrum Sports Net +"
+      ],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-18",
+      "hora": "19:00",
+      "zona": "Costa Rica",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "evento": "New Orleans Pelicans vs. Sacramento Kings",
+      "canales": [
+        "GCSEN",
+        "Pelicans.com"
+      ],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-18",
+      "hora": "19:00",
+      "zona": "Costa Rica",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "evento": "San Antonio Spurs vs. Chicago Bulls",
+      "canales": [
+        "DAZN SAS"
+      ],
       "importante": false,
       "fuente": "ESPN"
     }
