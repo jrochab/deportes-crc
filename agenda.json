@@ -1,49 +1,10 @@
 {
   "version_script": "v7-espn-localia",
-  "actualizado": "2026-12-16T10:57:56.960260-06:00",
+  "actualizado": "2026-12-16T17:55:11.527180-06:00",
   "zona_horaria": "America/Costa_Rica",
   "periodo_hasta": "2026-12-22",
-  "cantidad_eventos": 113,
+  "cantidad_eventos": 110,
   "eventos": [
-    {
-      "fecha": "2026-12-16",
-      "hora": "11:00",
-      "zona": "Costa Rica",
-      "deporte": "Tenis",
-      "liga": "Tenis WTA",
-      "torneo": "Open BLS de Limoges",
-      "categoria": "Women's Doubles",
-      "evento": "Tamara Korpatsch / Emily Webley-Smith vs. Aneta Kucmova / Aneta Laboutkova",
-      "canales": [],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-16",
-      "hora": "12:00",
-      "zona": "Costa Rica",
-      "deporte": "Tenis",
-      "liga": "Tenis WTA",
-      "torneo": "Open BLS de Limoges",
-      "categoria": "Women's Singles",
-      "evento": "Liv Boulard vs. Lisa Pigato",
-      "canales": [],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-16",
-      "hora": "13:00",
-      "zona": "Costa Rica",
-      "deporte": "Tenis",
-      "liga": "Tenis WTA",
-      "torneo": "Open BLS de Limoges",
-      "categoria": "Women's Singles",
-      "evento": "Maria Timofeeva vs. Greet Minnen",
-      "canales": [],
-      "importante": false,
-      "fuente": "ESPN"
-    },
     {
       "fecha": "2026-12-16",
       "hora": "18:00",
@@ -373,7 +334,7 @@
       "liga": "Tenis WTA",
       "torneo": "Open BLS de Limoges",
       "categoria": "Women's Doubles",
-      "evento": "TBD / TBD vs. Lucija Ciric Bagaric / Angelica Moratelli",
+      "evento": "Aneta Kucmova / Aneta Laboutkova vs. Lucija Ciric Bagaric / Angelica Moratelli",
       "canales": [],
       "importante": false,
       "fuente": "ESPN"
@@ -386,7 +347,7 @@
       "liga": "Tenis WTA",
       "torneo": "Open BLS de Limoges",
       "categoria": "Women's Singles",
-      "evento": "TBD vs. TBD",
+      "evento": "Greet Minnen vs. Lisa Pigato",
       "canales": [],
       "importante": false,
       "fuente": "ESPN"
