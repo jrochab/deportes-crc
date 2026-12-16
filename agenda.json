@@ -1,65 +1,13 @@
 {
   "version_script": "v7-espn-localia",
-  "actualizado": "2026-12-15T23:48:21.931184-06:00",
+  "actualizado": "2026-12-16T10:57:56.960260-06:00",
   "zona_horaria": "America/Costa_Rica",
-  "periodo_hasta": "2026-12-21",
-  "cantidad_eventos": 114,
+  "periodo_hasta": "2026-12-22",
+  "cantidad_eventos": 113,
   "eventos": [
     {
       "fecha": "2026-12-16",
-      "hora": "03:00",
-      "zona": "Costa Rica",
-      "deporte": "Tenis",
-      "liga": "Tenis WTA",
-      "torneo": "Open BLS de Limoges",
-      "categoria": "Women's Singles",
-      "evento": "Vendula Valdmannova vs. Tina Nadine Smith",
-      "canales": [],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-16",
-      "hora": "04:30",
-      "zona": "Costa Rica",
-      "deporte": "Tenis",
-      "liga": "Tenis WTA",
-      "torneo": "Open BLS de Limoges",
-      "categoria": "Women's Singles",
-      "evento": "Julia Avdeeva vs. Zhang Shuai",
-      "canales": [],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-16",
-      "hora": "06:00",
-      "zona": "Costa Rica",
-      "deporte": "Tenis",
-      "liga": "Tenis WTA",
-      "torneo": "Open BLS de Limoges",
-      "categoria": "Women's Singles",
-      "evento": "Elsa Jacquemot vs. Sara Sorribes Tormo",
-      "canales": [],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-16",
-      "hora": "07:30",
-      "zona": "Costa Rica",
-      "deporte": "Tenis",
-      "liga": "Tenis WTA",
-      "torneo": "Open BLS de Limoges",
-      "categoria": "Women's Singles",
-      "evento": "Jessika Ponchet vs. Amandine Monnot",
-      "canales": [],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-16",
-      "hora": "09:00",
+      "hora": "11:00",
       "zona": "Costa Rica",
       "deporte": "Tenis",
       "liga": "Tenis WTA",
@@ -72,7 +20,7 @@
     },
     {
       "fecha": "2026-12-16",
-      "hora": "10:30",
+      "hora": "12:00",
       "zona": "Costa Rica",
       "deporte": "Tenis",
       "liga": "Tenis WTA",
@@ -85,7 +33,7 @@
     },
     {
       "fecha": "2026-12-16",
-      "hora": "12:00",
+      "hora": "13:00",
       "zona": "Costa Rica",
       "deporte": "Tenis",
       "liga": "Tenis WTA",
@@ -264,7 +212,7 @@
       "zona": "Costa Rica",
       "deporte": "Fútbol",
       "liga": "Liga Promerica de Costa Rica",
-      "evento": "Alajuelense vs. Cartaginés",
+      "evento": "Alajuelense vs. Sporting San José",
       "canales": [
         "FUTV"
       ],
@@ -288,21 +236,8 @@
       "fuente": "ESPN"
     },
     {
-      "fecha": "2026-12-16",
-      "hora": "23:00",
-      "zona": "Costa Rica",
-      "deporte": "Tenis",
-      "liga": "Tenis WTA",
-      "torneo": "Open BLS de Limoges",
-      "categoria": "Women's Singles",
-      "evento": "Anna-Lena Friedsam vs. TBD",
-      "canales": [],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-16",
-      "hora": "23:00",
+      "fecha": "2026-12-17",
+      "hora": "03:00",
       "zona": "Costa Rica",
       "deporte": "Tenis",
       "liga": "Tenis WTA",
@@ -314,8 +249,21 @@
       "fuente": "ESPN"
     },
     {
-      "fecha": "2026-12-16",
-      "hora": "23:00",
+      "fecha": "2026-12-17",
+      "hora": "04:30",
+      "zona": "Costa Rica",
+      "deporte": "Tenis",
+      "liga": "Tenis WTA",
+      "torneo": "Open BLS de Limoges",
+      "categoria": "Women's Singles",
+      "evento": "Vendula Valdmannova vs. Zhang Shuai",
+      "canales": [],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-17",
+      "hora": "05:30",
       "zona": "Costa Rica",
       "deporte": "Tenis",
       "liga": "Tenis WTA",
@@ -327,21 +275,21 @@
       "fuente": "ESPN"
     },
     {
-      "fecha": "2026-12-16",
-      "hora": "23:00",
+      "fecha": "2026-12-17",
+      "hora": "07:00",
       "zona": "Costa Rica",
       "deporte": "Tenis",
       "liga": "Tenis WTA",
       "torneo": "Open BLS de Limoges",
-      "categoria": "Women's Doubles",
-      "evento": "Madeleine Brooks / Lara Salden vs. Jenny Lim / Amandine Monnot",
+      "categoria": "Women's Singles",
+      "evento": "Anna-Lena Friedsam vs. Jessika Ponchet",
       "canales": [],
       "importante": false,
       "fuente": "ESPN"
     },
     {
-      "fecha": "2026-12-16",
-      "hora": "23:00",
+      "fecha": "2026-12-17",
+      "hora": "08:30",
       "zona": "Costa Rica",
       "deporte": "Tenis",
       "liga": "Tenis WTA",
@@ -353,27 +301,27 @@
       "fuente": "ESPN"
     },
     {
-      "fecha": "2026-12-16",
-      "hora": "23:00",
+      "fecha": "2026-12-17",
+      "hora": "10:00",
       "zona": "Costa Rica",
       "deporte": "Tenis",
       "liga": "Tenis WTA",
       "torneo": "Open BLS de Limoges",
       "categoria": "Women's Singles",
-      "evento": "TBD vs. Alice Tubello",
+      "evento": "Sara Sorribes Tormo vs. Alice Tubello",
       "canales": [],
       "importante": false,
       "fuente": "ESPN"
     },
     {
-      "fecha": "2026-12-16",
-      "hora": "23:00",
+      "fecha": "2026-12-17",
+      "hora": "11:30",
       "zona": "Costa Rica",
       "deporte": "Tenis",
       "liga": "Tenis WTA",
       "torneo": "Open BLS de Limoges",
-      "categoria": "Women's Singles",
-      "evento": "TBD vs. TBD",
+      "categoria": "Women's Doubles",
+      "evento": "Madeleine Brooks / Lara Salden vs. Jenny Lim / Amandine Monnot",
       "canales": [],
       "importante": false,
       "fuente": "ESPN"
@@ -966,11 +914,13 @@
       "fecha": "2026-12-19",
       "hora": "20:00",
       "zona": "Costa Rica",
-      "deporte": "Fútbol",
-      "liga": "Liga Promerica de Costa Rica",
-      "evento": "Cartaginés vs. Alajuelense",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "evento": "Denver Nuggets vs. Los Angeles Lakers",
       "canales": [
-        "FUTV"
+        "NBA TV",
+        "Spectrum Sports Net",
+        "Spectrum Sports Net +"
       ],
       "importante": false,
       "fuente": "ESPN"
@@ -979,13 +929,11 @@
       "fecha": "2026-12-19",
       "hora": "20:00",
       "zona": "Costa Rica",
-      "deporte": "Baloncesto",
-      "liga": "NBA",
-      "evento": "Denver Nuggets vs. Los Angeles Lakers",
+      "deporte": "Fútbol",
+      "liga": "Liga Promerica de Costa Rica",
+      "evento": "Sporting San José vs. Alajuelense",
       "canales": [
-        "NBA TV",
-        "Spectrum Sports Net",
-        "Spectrum Sports Net +"
+        "FOX"
       ],
       "importante": false,
       "fuente": "ESPN"
@@ -1523,6 +1471,49 @@
       "evento": "LA Clippers vs. Denver Nuggets",
       "canales": [
         "ClipperVision"
+      ],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-22",
+      "hora": "18:00",
+      "zona": "Costa Rica",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "evento": "Washington Wizards vs. Toronto Raptors",
+      "canales": [
+        "MNMT"
+      ],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-22",
+      "hora": "19:00",
+      "zona": "Costa Rica",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "evento": "Oklahoma City Thunder vs. Detroit Pistons",
+      "canales": [
+        "KSBI",
+        "NBC",
+        "Thunder App"
+      ],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-22",
+      "hora": "21:30",
+      "zona": "Costa Rica",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "evento": "Golden State Warriors vs. Dallas Mavericks",
+      "canales": [
+        "KFAA-TV",
+        "MavsTV",
+        "NBC"
       ],
       "importante": false,
       "fuente": "ESPN"
