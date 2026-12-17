@@ -1,52 +1,13 @@
 {
   "version_script": "v7-espn-localia",
-  "actualizado": "2026-12-16T23:28:18.444882-06:00",
+  "actualizado": "2026-12-17T06:44:46.168048-06:00",
   "zona_horaria": "America/Costa_Rica",
-  "periodo_hasta": "2026-12-22",
-  "cantidad_eventos": 96,
+  "periodo_hasta": "2026-12-23",
+  "cantidad_eventos": 108,
   "eventos": [
     {
       "fecha": "2026-12-17",
-      "hora": "03:00",
-      "zona": "Costa Rica",
-      "deporte": "Tenis",
-      "liga": "Tenis WTA",
-      "torneo": "Open BLS de Limoges",
-      "categoria": "Women's Singles",
-      "evento": "Ekaterine Gorgodze vs. Joanna Garland",
-      "canales": [],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-17",
-      "hora": "04:30",
-      "zona": "Costa Rica",
-      "deporte": "Tenis",
-      "liga": "Tenis WTA",
-      "torneo": "Open BLS de Limoges",
-      "categoria": "Women's Singles",
-      "evento": "Vendula Valdmannova vs. Zhang Shuai",
-      "canales": [],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-17",
-      "hora": "05:30",
-      "zona": "Costa Rica",
-      "deporte": "Tenis",
-      "liga": "Tenis WTA",
-      "torneo": "Open BLS de Limoges",
-      "categoria": "Women's Singles",
-      "evento": "Jenny Lim vs. Aneta Kucmova",
-      "canales": [],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-17",
-      "hora": "07:00",
+      "hora": "08:00",
       "zona": "Costa Rica",
       "deporte": "Tenis",
       "liga": "Tenis WTA",
@@ -59,7 +20,7 @@
     },
     {
       "fecha": "2026-12-17",
-      "hora": "08:30",
+      "hora": "09:30",
       "zona": "Costa Rica",
       "deporte": "Tenis",
       "liga": "Tenis WTA",
@@ -72,7 +33,7 @@
     },
     {
       "fecha": "2026-12-17",
-      "hora": "10:00",
+      "hora": "11:00",
       "zona": "Costa Rica",
       "deporte": "Tenis",
       "liga": "Tenis WTA",
@@ -85,7 +46,7 @@
     },
     {
       "fecha": "2026-12-17",
-      "hora": "11:30",
+      "hora": "12:30",
       "zona": "Costa Rica",
       "deporte": "Tenis",
       "liga": "Tenis WTA",
@@ -169,7 +130,7 @@
       "liga": "Tenis WTA",
       "torneo": "Open BLS de Limoges",
       "categoria": "Women's Singles",
-      "evento": "TBD vs. TBD",
+      "evento": "TBD vs. Joanna Garland",
       "canales": [],
       "importante": false,
       "fuente": "ESPN"
@@ -195,7 +156,7 @@
       "liga": "Tenis WTA",
       "torneo": "Open BLS de Limoges",
       "categoria": "Women's Singles",
-      "evento": "TBD vs. TBD",
+      "evento": "TBD vs. Zhang Shuai",
       "canales": [],
       "importante": false,
       "fuente": "ESPN"
@@ -1284,6 +1245,207 @@
         "KFAA-TV",
         "MavsTV",
         "NBC"
+      ],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-23",
+      "hora": "18:00",
+      "zona": "Costa Rica",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "evento": "Atlanta Hawks vs. Detroit Pistons",
+      "canales": [],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-23",
+      "hora": "18:00",
+      "zona": "Costa Rica",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "evento": "Orlando Magic vs. Charlotte Hornets",
+      "canales": [],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-23",
+      "hora": "18:00",
+      "zona": "Costa Rica",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "evento": "Washington Wizards vs. Cleveland Cavaliers",
+      "canales": [
+        "MNMT"
+      ],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-23",
+      "hora": "18:30",
+      "zona": "Costa Rica",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "evento": "Boston Celtics vs. Portland Trail Blazers",
+      "canales": [
+        "BlazerVision"
+      ],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-23",
+      "hora": "18:30",
+      "zona": "Costa Rica",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "evento": "Brooklyn Nets vs. San Antonio Spurs",
+      "canales": [
+        "DAZN (YES)"
+      ],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-23",
+      "hora": "18:30",
+      "zona": "Costa Rica",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "evento": "Miami Heat vs. Chicago Bulls",
+      "canales": [],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-23",
+      "hora": "18:30",
+      "zona": "Costa Rica",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "evento": "New York Knicks vs. Utah Jazz",
+      "canales": [
+        "Jazz+",
+        "KJZZ-TV"
+      ],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-23",
+      "hora": "18:30",
+      "zona": "Costa Rica",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "evento": "Philadelphia 76ers vs. Houston Rockets",
+      "canales": [
+        "Prime Video"
+      ],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-23",
+      "hora": "19:00",
+      "zona": "Costa Rica",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "evento": "Memphis Grizzlies vs. Toronto Raptors",
+      "canales": [],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-23",
+      "hora": "19:00",
+      "zona": "Costa Rica",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "evento": "Milwaukee Bucks vs. Minnesota Timberwolves",
+      "canales": [
+        "Bucks App",
+        "DAZN MIN",
+        "MyMi"
+      ],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-23",
+      "hora": "19:00",
+      "zona": "Costa Rica",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "evento": "New Orleans Pelicans vs. Oklahoma City Thunder",
+      "canales": [
+        "GCSEN",
+        "KSBI",
+        "Pelicans.com",
+        "Thunder App"
+      ],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-23",
+      "hora": "20:00",
+      "zona": "Costa Rica",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "evento": "Phoenix Suns vs. Indiana Pacers",
+      "canales": [
+        "Arizona's Family 3TV",
+        "Arizona's Family CBS5",
+        "DAZN IND",
+        "KPHE",
+        "KPHO",
+        "Suns Live"
+      ],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-23",
+      "hora": "21:00",
+      "zona": "Costa Rica",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "evento": "Los Angeles Lakers vs. Denver Nuggets",
+      "canales": [
+        "Prime Video",
+        "Spectrum Sports Net",
+        "Spectrum Sports Net +"
+      ],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-23",
+      "hora": "21:00",
+      "zona": "Costa Rica",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "evento": "Sacramento Kings vs. Dallas Mavericks",
+      "canales": [
+        "KFAA-TV",
+        "MavsTV"
+      ],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-23",
+      "hora": "21:30",
+      "zona": "Costa Rica",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "evento": "LA Clippers vs. Golden State Warriors",
+      "canales": [
+        "ClipperVision"
       ],
       "importante": false,
       "fuente": "ESPN"
