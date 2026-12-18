@@ -1,26 +1,13 @@
 {
   "version_script": "v7-espn-localia",
-  "actualizado": "2026-12-17T22:53:16.334291-06:00",
+  "actualizado": "2026-12-18T06:23:14.868967-06:00",
   "zona_horaria": "America/Costa_Rica",
-  "periodo_hasta": "2026-12-23",
+  "periodo_hasta": "2026-12-24",
   "cantidad_eventos": 101,
   "eventos": [
     {
       "fecha": "2026-12-18",
-      "hora": "04:30",
-      "zona": "Costa Rica",
-      "deporte": "Tenis",
-      "liga": "Tenis WTA",
-      "torneo": "Open BLS de Limoges",
-      "categoria": "Women's Singles",
-      "evento": "Greet Minnen vs. Lisa Pigato",
-      "canales": [],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-18",
-      "hora": "06:00",
+      "hora": "06:25",
       "zona": "Costa Rica",
       "deporte": "Tenis",
       "liga": "Tenis WTA",
@@ -33,7 +20,7 @@
     },
     {
       "fecha": "2026-12-18",
-      "hora": "07:00",
+      "hora": "08:00",
       "zona": "Costa Rica",
       "deporte": "Tenis",
       "liga": "Tenis WTA",
@@ -46,7 +33,7 @@
     },
     {
       "fecha": "2026-12-18",
-      "hora": "08:30",
+      "hora": "09:30",
       "zona": "Costa Rica",
       "deporte": "Tenis",
       "liga": "Tenis WTA",
@@ -59,7 +46,7 @@
     },
     {
       "fecha": "2026-12-18",
-      "hora": "10:00",
+      "hora": "11:00",
       "zona": "Costa Rica",
       "deporte": "Tenis",
       "liga": "Tenis WTA",
@@ -85,7 +72,7 @@
     },
     {
       "fecha": "2026-12-18",
-      "hora": "11:30",
+      "hora": "12:30",
       "zona": "Costa Rica",
       "deporte": "Tenis",
       "liga": "Tenis WTA",
@@ -280,6 +267,19 @@
       "canales": [
         "DAZN SAS"
       ],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-18",
+      "hora": "23:00",
+      "zona": "Costa Rica",
+      "deporte": "Tenis",
+      "liga": "Tenis WTA",
+      "torneo": "Open BLS de Limoges",
+      "categoria": "Women's Singles",
+      "evento": "Greet Minnen vs. TBD",
+      "canales": [],
       "importante": false,
       "fuente": "ESPN"
     },
