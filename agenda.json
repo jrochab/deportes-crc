@@ -1,114 +1,10 @@
 {
   "version_script": "v7-espn-localia",
-  "actualizado": "2026-12-18T06:23:14.868967-06:00",
+  "actualizado": "2026-12-18T15:47:22.910639-06:00",
   "zona_horaria": "America/Costa_Rica",
   "periodo_hasta": "2026-12-24",
-  "cantidad_eventos": 101,
+  "cantidad_eventos": 94,
   "eventos": [
-    {
-      "fecha": "2026-12-18",
-      "hora": "06:25",
-      "zona": "Costa Rica",
-      "deporte": "Tenis",
-      "liga": "Tenis WTA",
-      "torneo": "Open BLS de Limoges",
-      "categoria": "Women's Singles",
-      "evento": "Jessika Ponchet vs. Joanna Garland",
-      "canales": [],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-18",
-      "hora": "08:00",
-      "zona": "Costa Rica",
-      "deporte": "Tenis",
-      "liga": "Tenis WTA",
-      "torneo": "Open BLS de Limoges",
-      "categoria": "Women's Singles",
-      "evento": "Jenny Lim vs. Zhang Shuai",
-      "canales": [],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-18",
-      "hora": "09:30",
-      "zona": "Costa Rica",
-      "deporte": "Tenis",
-      "liga": "Tenis WTA",
-      "torneo": "Open BLS de Limoges",
-      "categoria": "Women's Singles",
-      "evento": "Alice Tubello vs. Ekaterina Alexandrova",
-      "canales": [],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-18",
-      "hora": "11:00",
-      "zona": "Costa Rica",
-      "deporte": "Tenis",
-      "liga": "Tenis WTA",
-      "torneo": "Open BLS de Limoges",
-      "categoria": "Women's Doubles",
-      "evento": "Aneta Kucmova / Aneta Laboutkova vs. Lucija Ciric Bagaric / Angelica Moratelli",
-      "canales": [],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-18",
-      "hora": "11:30",
-      "zona": "Costa Rica",
-      "deporte": "Fútbol",
-      "liga": "Serie A",
-      "evento": "Frosinone vs. Lazio",
-      "canales": [
-        "Paramount+"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-18",
-      "hora": "12:30",
-      "zona": "Costa Rica",
-      "deporte": "Tenis",
-      "liga": "Tenis WTA",
-      "torneo": "Open BLS de Limoges",
-      "categoria": "Women's Doubles",
-      "evento": "Weronika Falkowska / Isabelle Haverlag vs. Madeleine Brooks / Lara Salden",
-      "canales": [],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-18",
-      "hora": "13:30",
-      "zona": "Costa Rica",
-      "deporte": "Fútbol",
-      "liga": "Bundesliga",
-      "evento": "Bayern Munich vs. Werder Bremen",
-      "canales": [
-        "Fandango"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-18",
-      "hora": "13:45",
-      "zona": "Costa Rica",
-      "deporte": "Fútbol",
-      "liga": "Serie A",
-      "evento": "Lecce vs. Internazionale",
-      "canales": [
-        "Paramount+"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
     {
       "fecha": "2026-12-18",
       "hora": "18:00",
@@ -118,6 +14,7 @@
       "evento": "Charlotte Hornets vs. Oklahoma City Thunder",
       "canales": [
         "KSBI",
+        "NBA League Pass",
         "Thunder App"
       ],
       "importante": false,
@@ -144,7 +41,8 @@
       "liga": "NBA",
       "evento": "Washington Wizards vs. New York Knicks",
       "canales": [
-        "MNMT"
+        "MNMT",
+        "NBA League Pass"
       ],
       "importante": false,
       "fuente": "ESPN"
@@ -158,7 +56,8 @@
       "evento": "Boston Celtics vs. Utah Jazz",
       "canales": [
         "Jazz+",
-        "KJZZ-TV"
+        "KJZZ-TV",
+        "NBA League Pass"
       ],
       "importante": false,
       "fuente": "ESPN"
@@ -171,7 +70,8 @@
       "liga": "NBA",
       "evento": "Brooklyn Nets vs. Orlando Magic",
       "canales": [
-        "DAZN (YES)"
+        "DAZN (YES)",
+        "NBA League Pass"
       ],
       "importante": false,
       "fuente": "ESPN"
@@ -183,7 +83,9 @@
       "deporte": "Baloncesto",
       "liga": "NBA",
       "evento": "Detroit Pistons vs. Cleveland Cavaliers",
-      "canales": [],
+      "canales": [
+        "NBA League Pass"
+      ],
       "importante": false,
       "fuente": "ESPN"
     },
@@ -195,7 +97,8 @@
       "liga": "NBA",
       "evento": "Memphis Grizzlies vs. Houston Rockets",
       "canales": [
-        "DAZN MEM"
+        "DAZN MEM",
+        "NBA League Pass"
       ],
       "importante": false,
       "fuente": "ESPN"
@@ -208,7 +111,8 @@
       "liga": "NBA",
       "evento": "Miami Heat vs. LA Clippers",
       "canales": [
-        "ClipperVision"
+        "ClipperVision",
+        "NBA League Pass"
       ],
       "importante": false,
       "fuente": "ESPN"
@@ -224,6 +128,7 @@
         "Arizona's Family 3TV",
         "Bucks App",
         "MyMi",
+        "NBA League Pass",
         "Suns Live"
       ],
       "importante": false,
@@ -237,6 +142,7 @@
       "liga": "NBA",
       "evento": "Minnesota Timberwolves vs. Los Angeles Lakers",
       "canales": [
+        "NBA League Pass",
         "Spectrum Sports Net",
         "Spectrum Sports Net +"
       ],
@@ -252,6 +158,7 @@
       "evento": "New Orleans Pelicans vs. Sacramento Kings",
       "canales": [
         "GCSEN",
+        "NBA League Pass",
         "Pelicans.com"
       ],
       "importante": false,
@@ -265,21 +172,9 @@
       "liga": "NBA",
       "evento": "San Antonio Spurs vs. Chicago Bulls",
       "canales": [
-        "DAZN SAS"
+        "DAZN SAS",
+        "NBA League Pass"
       ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-18",
-      "hora": "23:00",
-      "zona": "Costa Rica",
-      "deporte": "Tenis",
-      "liga": "Tenis WTA",
-      "torneo": "Open BLS de Limoges",
-      "categoria": "Women's Singles",
-      "evento": "Greet Minnen vs. TBD",
-      "canales": [],
       "importante": false,
       "fuente": "ESPN"
     },
@@ -432,6 +327,19 @@
     },
     {
       "fecha": "2026-12-19",
+      "hora": "09:30",
+      "zona": "Costa Rica",
+      "deporte": "Tenis",
+      "liga": "Tenis WTA",
+      "torneo": "Open BLS de Limoges",
+      "categoria": "Women's Singles",
+      "evento": "Zhang Shuai vs. Ekaterina Alexandrova",
+      "canales": [],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-19",
       "hora": "11:00",
       "zona": "Costa Rica",
       "deporte": "Fútbol",
@@ -440,6 +348,19 @@
       "canales": [
         "Paramount+"
       ],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-19",
+      "hora": "11:30",
+      "zona": "Costa Rica",
+      "deporte": "Tenis",
+      "liga": "Tenis WTA",
+      "torneo": "Open BLS de Limoges",
+      "categoria": "Women's Singles",
+      "evento": "Greet Minnen vs. Joanna Garland",
+      "canales": [],
       "importante": false,
       "fuente": "ESPN"
     },
@@ -520,7 +441,8 @@
       "evento": "Charlotte Hornets vs. Portland Trail Blazers",
       "canales": [
         "BlazerVision",
-        "KUNP 16"
+        "KUNP 16",
+        "NBA League Pass"
       ],
       "importante": false,
       "fuente": "ESPN"
@@ -532,7 +454,9 @@
       "deporte": "Baloncesto",
       "liga": "NBA",
       "evento": "Atlanta Hawks vs. Orlando Magic",
-      "canales": [],
+      "canales": [
+        "NBA League Pass"
+      ],
       "importante": false,
       "fuente": "ESPN"
     },
@@ -545,7 +469,8 @@
       "evento": "Dallas Mavericks vs. Chicago Bulls",
       "canales": [
         "KFAA-TV",
-        "MavsTV"
+        "MavsTV",
+        "NBA League Pass"
       ],
       "importante": false,
       "fuente": "ESPN"
@@ -586,7 +511,7 @@
       "liga": "Tenis WTA",
       "torneo": "Open BLS de Limoges",
       "categoria": "Women's Doubles",
-      "evento": "TBD vs. TBD",
+      "evento": "Madeleine Brooks / Lara Salden vs. Aneta Kucmova / Aneta Laboutkova",
       "canales": [],
       "importante": false,
       "fuente": "ESPN"
@@ -813,7 +738,8 @@
       "evento": "Brooklyn Nets vs. Washington Wizards",
       "canales": [
         "DAZN (YES)",
-        "MNMT"
+        "MNMT",
+        "NBA League Pass"
       ],
       "importante": false,
       "fuente": "ESPN"
@@ -839,7 +765,9 @@
       "deporte": "Baloncesto",
       "liga": "NBA",
       "evento": "Toronto Raptors vs. Houston Rockets",
-      "canales": [],
+      "canales": [
+        "NBA League Pass"
+      ],
       "importante": false,
       "fuente": "ESPN"
     },
@@ -853,6 +781,7 @@
       "canales": [
         "Arizona's Family 3TV",
         "DAZN MEM",
+        "NBA League Pass",
         "Suns Live"
       ],
       "importante": false,
@@ -868,7 +797,8 @@
       "canales": [
         "DAZN CLE",
         "Jazz+",
-        "KJZZ-TV"
+        "KJZZ-TV",
+        "NBA League Pass"
       ],
       "importante": false,
       "fuente": "ESPN"
@@ -880,7 +810,9 @@
       "deporte": "Baloncesto",
       "liga": "NBA",
       "evento": "Miami Heat vs. Sacramento Kings",
-      "canales": [],
+      "canales": [
+        "NBA League Pass"
+      ],
       "importante": false,
       "fuente": "ESPN"
     },
@@ -893,6 +825,7 @@
       "evento": "Atlanta Hawks vs. Oklahoma City Thunder",
       "canales": [
         "KSBI",
+        "NBA League Pass",
         "Thunder App"
       ],
       "importante": false,
@@ -908,6 +841,7 @@
       "canales": [
         "DAZN SAS",
         "GCSEN",
+        "NBA League Pass",
         "Pelicans.com"
       ],
       "importante": false,
@@ -920,7 +854,9 @@
       "deporte": "Baloncesto",
       "liga": "NBA",
       "evento": "Boston Celtics vs. Detroit Pistons",
-      "canales": [],
+      "canales": [
+        "NBA League Pass"
+      ],
       "importante": false,
       "fuente": "ESPN"
     },
@@ -933,7 +869,8 @@
       "evento": "Milwaukee Bucks vs. Golden State Warriors",
       "canales": [
         "Bucks App",
-        "MyMi"
+        "MyMi",
+        "NBA League Pass"
       ],
       "importante": false,
       "fuente": "ESPN"
@@ -947,7 +884,8 @@
       "evento": "LA Clippers vs. Indiana Pacers",
       "canales": [
         "ClipperVision",
-        "DAZN IND"
+        "DAZN IND",
+        "NBA League Pass"
       ],
       "importante": false,
       "fuente": "ESPN"
@@ -986,7 +924,9 @@
       "deporte": "Baloncesto",
       "liga": "NBA",
       "evento": "Charlotte Hornets vs. Philadelphia 76ers",
-      "canales": [],
+      "canales": [
+        "NBA League Pass"
+      ],
       "importante": false,
       "fuente": "ESPN"
     },
@@ -1010,7 +950,9 @@
       "deporte": "Baloncesto",
       "liga": "NBA",
       "evento": "Orlando Magic vs. Sacramento Kings",
-      "canales": [],
+      "canales": [
+        "NBA League Pass"
+      ],
       "importante": false,
       "fuente": "ESPN"
     },
@@ -1024,7 +966,8 @@
       "canales": [
         "BlazerVision",
         "DAZN (YES)",
-        "KUNP 16"
+        "KUNP 16",
+        "NBA League Pass"
       ],
       "importante": false,
       "fuente": "ESPN"
@@ -1036,7 +979,9 @@
       "deporte": "Baloncesto",
       "liga": "NBA",
       "evento": "Miami Heat vs. Chicago Bulls",
-      "canales": [],
+      "canales": [
+        "NBA League Pass"
+      ],
       "importante": false,
       "fuente": "ESPN"
     },
@@ -1051,6 +996,7 @@
         "Arizona's Family CBS5",
         "KPHE",
         "KPHO",
+        "NBA League Pass",
         "Suns Live"
       ],
       "importante": false,
@@ -1066,6 +1012,7 @@
       "canales": [
         "DAZN MEM",
         "GCSEN",
+        "NBA League Pass",
         "Pelicans.com"
       ],
       "importante": false,
@@ -1081,7 +1028,8 @@
       "canales": [
         "Bucks App",
         "DAZN SAS",
-        "MyMi"
+        "MyMi",
+        "NBA League Pass"
       ],
       "importante": false,
       "fuente": "ESPN"
@@ -1110,7 +1058,8 @@
       "liga": "NBA",
       "evento": "LA Clippers vs. Denver Nuggets",
       "canales": [
-        "ClipperVision"
+        "ClipperVision",
+        "NBA League Pass"
       ],
       "importante": false,
       "fuente": "ESPN"
@@ -1123,7 +1072,8 @@
       "liga": "NBA",
       "evento": "Washington Wizards vs. Toronto Raptors",
       "canales": [
-        "MNMT"
+        "MNMT",
+        "NBA League Pass"
       ],
       "importante": false,
       "fuente": "ESPN"
@@ -1165,7 +1115,9 @@
       "deporte": "Baloncesto",
       "liga": "NBA",
       "evento": "Atlanta Hawks vs. Detroit Pistons",
-      "canales": [],
+      "canales": [
+        "NBA League Pass"
+      ],
       "importante": false,
       "fuente": "ESPN"
     },
@@ -1176,7 +1128,9 @@
       "deporte": "Baloncesto",
       "liga": "NBA",
       "evento": "Orlando Magic vs. Charlotte Hornets",
-      "canales": [],
+      "canales": [
+        "NBA League Pass"
+      ],
       "importante": false,
       "fuente": "ESPN"
     },
@@ -1188,7 +1142,8 @@
       "liga": "NBA",
       "evento": "Washington Wizards vs. Cleveland Cavaliers",
       "canales": [
-        "MNMT"
+        "MNMT",
+        "NBA League Pass"
       ],
       "importante": false,
       "fuente": "ESPN"
@@ -1201,7 +1156,8 @@
       "liga": "NBA",
       "evento": "Boston Celtics vs. Portland Trail Blazers",
       "canales": [
-        "BlazerVision"
+        "BlazerVision",
+        "NBA League Pass"
       ],
       "importante": false,
       "fuente": "ESPN"
@@ -1214,7 +1170,8 @@
       "liga": "NBA",
       "evento": "Brooklyn Nets vs. San Antonio Spurs",
       "canales": [
-        "DAZN (YES)"
+        "DAZN (YES)",
+        "NBA League Pass"
       ],
       "importante": false,
       "fuente": "ESPN"
@@ -1226,7 +1183,9 @@
       "deporte": "Baloncesto",
       "liga": "NBA",
       "evento": "Miami Heat vs. Chicago Bulls",
-      "canales": [],
+      "canales": [
+        "NBA League Pass"
+      ],
       "importante": false,
       "fuente": "ESPN"
     },
@@ -1239,7 +1198,8 @@
       "evento": "New York Knicks vs. Utah Jazz",
       "canales": [
         "Jazz+",
-        "KJZZ-TV"
+        "KJZZ-TV",
+        "NBA League Pass"
       ],
       "importante": false,
       "fuente": "ESPN"
@@ -1264,7 +1224,9 @@
       "deporte": "Baloncesto",
       "liga": "NBA",
       "evento": "Memphis Grizzlies vs. Toronto Raptors",
-      "canales": [],
+      "canales": [
+        "NBA League Pass"
+      ],
       "importante": false,
       "fuente": "ESPN"
     },
@@ -1278,7 +1240,8 @@
       "canales": [
         "Bucks App",
         "DAZN MIN",
-        "MyMi"
+        "MyMi",
+        "NBA League Pass"
       ],
       "importante": false,
       "fuente": "ESPN"
@@ -1293,6 +1256,7 @@
       "canales": [
         "GCSEN",
         "KSBI",
+        "NBA League Pass",
         "Pelicans.com",
         "Thunder App"
       ],
@@ -1312,6 +1276,7 @@
         "DAZN IND",
         "KPHE",
         "KPHO",
+        "NBA League Pass",
         "Suns Live"
       ],
       "importante": false,
@@ -1341,7 +1306,8 @@
       "evento": "Sacramento Kings vs. Dallas Mavericks",
       "canales": [
         "KFAA-TV",
-        "MavsTV"
+        "MavsTV",
+        "NBA League Pass"
       ],
       "importante": false,
       "fuente": "ESPN"
@@ -1354,7 +1320,8 @@
       "liga": "NBA",
       "evento": "LA Clippers vs. Golden State Warriors",
       "canales": [
-        "ClipperVision"
+        "ClipperVision",
+        "NBA League Pass"
       ],
       "importante": false,
       "fuente": "ESPN"
