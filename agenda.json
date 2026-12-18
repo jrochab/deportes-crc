@@ -1,49 +1,10 @@
 {
   "version_script": "v7-espn-localia",
-  "actualizado": "2026-12-17T15:56:01.609340-06:00",
+  "actualizado": "2026-12-17T22:53:16.334291-06:00",
   "zona_horaria": "America/Costa_Rica",
   "periodo_hasta": "2026-12-23",
-  "cantidad_eventos": 104,
+  "cantidad_eventos": 101,
   "eventos": [
-    {
-      "fecha": "2026-12-17",
-      "hora": "18:00",
-      "zona": "Costa Rica",
-      "deporte": "Baloncesto",
-      "liga": "NBA",
-      "evento": "Indiana Pacers vs. Portland Trail Blazers",
-      "canales": [
-        "BlazerVision"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-17",
-      "hora": "18:00",
-      "zona": "Costa Rica",
-      "deporte": "Baloncesto",
-      "liga": "NBA",
-      "evento": "Philadelphia 76ers vs. Dallas Mavericks",
-      "canales": [
-        "KFAA-TV",
-        "MavsTV",
-        "NBA TV"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-17",
-      "hora": "20:00",
-      "zona": "Costa Rica",
-      "deporte": "Baloncesto",
-      "liga": "NBA",
-      "evento": "Denver Nuggets vs. Atlanta Hawks",
-      "canales": [],
-      "importante": false,
-      "fuente": "ESPN"
-    },
     {
       "fecha": "2026-12-18",
       "hora": "04:30",
