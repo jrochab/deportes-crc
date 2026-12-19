@@ -1,104 +1,10 @@
 {
   "version_script": "v7-espn-localia",
-  "actualizado": "2026-12-19T10:50:52.528401-06:00",
+  "actualizado": "2026-12-19T15:05:22.936522-06:00",
   "zona_horaria": "America/Costa_Rica",
   "periodo_hasta": "2026-12-25",
-  "cantidad_eventos": 75,
+  "cantidad_eventos": 69,
   "eventos": [
-    {
-      "fecha": "2026-12-19",
-      "hora": "11:00",
-      "zona": "Costa Rica",
-      "deporte": "Fútbol",
-      "liga": "Serie A",
-      "evento": "AC Milan vs. Como",
-      "canales": [
-        "Paramount+"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-19",
-      "hora": "11:30",
-      "zona": "Costa Rica",
-      "deporte": "Tenis",
-      "liga": "Tenis WTA",
-      "torneo": "Open BLS de Limoges",
-      "categoria": "Women's Singles",
-      "evento": "Greet Minnen vs. Joanna Garland",
-      "canales": [],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-19",
-      "hora": "11:30",
-      "zona": "Costa Rica",
-      "deporte": "Fútbol",
-      "liga": "Premier League",
-      "evento": "Liverpool vs. Tottenham Hotspur",
-      "canales": [
-        "NBC",
-        "Tele"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-19",
-      "hora": "11:30",
-      "zona": "Costa Rica",
-      "deporte": "Fútbol",
-      "liga": "LaLiga",
-      "evento": "Osasuna vs. Villarreal",
-      "canales": [
-        "ESPN Deportes",
-        "ESPN+"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-19",
-      "hora": "11:30",
-      "zona": "Costa Rica",
-      "deporte": "Fútbol",
-      "liga": "Bundesliga",
-      "evento": "RB Leipzig vs. Borussia Dortmund",
-      "canales": [
-        "USA Net"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-19",
-      "hora": "13:45",
-      "zona": "Costa Rica",
-      "deporte": "Fútbol",
-      "liga": "Serie A",
-      "evento": "AS Roma vs. Juventus",
-      "canales": [
-        "Paramount+"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-19",
-      "hora": "14:00",
-      "zona": "Costa Rica",
-      "deporte": "Fútbol",
-      "liga": "LaLiga",
-      "evento": "Barcelona vs. Real Sociedad",
-      "canales": [
-        "ESPN Deportes",
-        "ESPN+"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
     {
       "fecha": "2026-12-19",
       "hora": "17:00",
@@ -171,19 +77,6 @@
       "fuente": "ESPN"
     },
     {
-      "fecha": "2026-12-19",
-      "hora": "23:00",
-      "zona": "Costa Rica",
-      "deporte": "Tenis",
-      "liga": "Tenis WTA",
-      "torneo": "Open BLS de Limoges",
-      "categoria": "Women's Doubles",
-      "evento": "Madeleine Brooks / Lara Salden vs. Aneta Kucmova / Aneta Laboutkova",
-      "canales": [],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
       "fecha": "2026-12-20",
       "hora": "05:30",
       "zona": "Costa Rica",
@@ -193,6 +86,19 @@
       "canales": [
         "Paramount+"
       ],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-20",
+      "hora": "07:00",
+      "zona": "Costa Rica",
+      "deporte": "Tenis",
+      "liga": "Tenis WTA",
+      "torneo": "Open BLS de Limoges",
+      "categoria": "Women's Doubles",
+      "evento": "Madeleine Brooks / Lara Salden vs. Aneta Kucmova / Aneta Laboutkova",
+      "canales": [],
       "importante": false,
       "fuente": "ESPN"
     },
@@ -273,6 +179,19 @@
       "canales": [
         "Paramount+"
       ],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-20",
+      "hora": "08:30",
+      "zona": "Costa Rica",
+      "deporte": "Tenis",
+      "liga": "Tenis WTA",
+      "torneo": "Open BLS de Limoges",
+      "categoria": "Women's Singles",
+      "evento": "Joanna Garland vs. Ekaterina Alexandrova",
+      "canales": [],
       "importante": false,
       "fuente": "ESPN"
     },
