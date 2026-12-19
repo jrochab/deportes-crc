@@ -1,9 +1,9 @@
 {
   "version_script": "v7-espn-localia",
-  "actualizado": "2026-12-18T22:45:00.401524-06:00",
+  "actualizado": "2026-12-19T05:46:17.855127-06:00",
   "zona_horaria": "America/Costa_Rica",
-  "periodo_hasta": "2026-12-24",
-  "cantidad_eventos": 82,
+  "periodo_hasta": "2026-12-25",
+  "cantidad_eventos": 87,
   "eventos": [
     {
       "fecha": "2026-12-19",
@@ -1149,6 +1149,76 @@
       "canales": [
         "ClipperVision",
         "NBA League Pass"
+      ],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-25",
+      "hora": "11:00",
+      "zona": "Costa Rica",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "evento": "New York Knicks vs. San Antonio Spurs",
+      "canales": [
+        "ABC",
+        "ESPN"
+      ],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-25",
+      "hora": "13:30",
+      "zona": "Costa Rica",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "evento": "Boston Celtics vs. Miami Heat",
+      "canales": [
+        "ABC",
+        "ESPN"
+      ],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-25",
+      "hora": "16:00",
+      "zona": "Costa Rica",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "evento": "Los Angeles Lakers vs. Philadelphia 76ers",
+      "canales": [
+        "ABC",
+        "ESPN"
+      ],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-25",
+      "hora": "19:00",
+      "zona": "Costa Rica",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "evento": "Minnesota Timberwolves vs. Oklahoma City Thunder",
+      "canales": [
+        "ABC",
+        "ESPN"
+      ],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-25",
+      "hora": "21:30",
+      "zona": "Costa Rica",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "evento": "Golden State Warriors vs. Denver Nuggets",
+      "canales": [
+        "ABC",
+        "ESPN"
       ],
       "importante": false,
       "fuente": "ESPN"
