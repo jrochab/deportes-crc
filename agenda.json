@@ -1,23 +1,10 @@
 {
   "version_script": "v7-espn-localia",
-  "actualizado": "2026-12-19T22:34:18.596447-06:00",
+  "actualizado": "2026-12-20T05:53:57.092921-06:00",
   "zona_horaria": "America/Costa_Rica",
-  "periodo_hasta": "2026-12-25",
-  "cantidad_eventos": 64,
+  "periodo_hasta": "2026-12-26",
+  "cantidad_eventos": 78,
   "eventos": [
-    {
-      "fecha": "2026-12-20",
-      "hora": "05:30",
-      "zona": "Costa Rica",
-      "deporte": "Fútbol",
-      "liga": "Serie A",
-      "evento": "Fiorentina vs. Bologna",
-      "canales": [
-        "Paramount+"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
     {
       "fecha": "2026-12-20",
       "hora": "07:00",
@@ -907,6 +894,202 @@
       "canales": [
         "ABC",
         "ESPN"
+      ],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-26",
+      "hora": "06:30",
+      "zona": "Costa Rica",
+      "deporte": "Fútbol",
+      "liga": "Premier League",
+      "evento": "Aston Villa vs. Leeds United",
+      "canales": [],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-26",
+      "hora": "09:00",
+      "zona": "Costa Rica",
+      "deporte": "Fútbol",
+      "liga": "Premier League",
+      "evento": "Everton vs. Sunderland",
+      "canales": [],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-26",
+      "hora": "09:00",
+      "zona": "Costa Rica",
+      "deporte": "Fútbol",
+      "liga": "Premier League",
+      "evento": "Fulham vs. Brighton & Hove Albion",
+      "canales": [],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-26",
+      "hora": "09:00",
+      "zona": "Costa Rica",
+      "deporte": "Fútbol",
+      "liga": "Premier League",
+      "evento": "Ipswich Town vs. Brentford",
+      "canales": [],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-26",
+      "hora": "09:00",
+      "zona": "Costa Rica",
+      "deporte": "Fútbol",
+      "liga": "Premier League",
+      "evento": "Tottenham Hotspur vs. AFC Bournemouth",
+      "canales": [],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-26",
+      "hora": "11:30",
+      "zona": "Costa Rica",
+      "deporte": "Fútbol",
+      "liga": "Premier League",
+      "evento": "Hull City vs. Liverpool",
+      "canales": [],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-26",
+      "hora": "12:00",
+      "zona": "Costa Rica",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "evento": "Washington Wizards vs. Portland Trail Blazers",
+      "canales": [
+        "BlazerVision",
+        "KUNP 16",
+        "MNMT",
+        "NBA League Pass"
+      ],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-26",
+      "hora": "14:00",
+      "zona": "Costa Rica",
+      "deporte": "Fútbol",
+      "liga": "Premier League",
+      "evento": "Newcastle United vs. Manchester City",
+      "canales": [],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-26",
+      "hora": "14:30",
+      "zona": "Costa Rica",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "evento": "Atlanta Hawks vs. Charlotte Hornets",
+      "canales": [
+        "NBA League Pass"
+      ],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-26",
+      "hora": "16:00",
+      "zona": "Costa Rica",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "evento": "Utah Jazz vs. Indiana Pacers",
+      "canales": [
+        "DAZN IND",
+        "Jazz+",
+        "KJZZ-TV",
+        "NBA League Pass"
+      ],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-26",
+      "hora": "17:00",
+      "zona": "Costa Rica",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "evento": "Brooklyn Nets vs. New Orleans Pelicans",
+      "canales": [
+        "DAZN (YES)",
+        "GCSEN",
+        "NBA League Pass",
+        "Pelicans.com"
+      ],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-26",
+      "hora": "18:00",
+      "zona": "Costa Rica",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "evento": "Orlando Magic vs. Toronto Raptors",
+      "canales": [
+        "NBA League Pass"
+      ],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-26",
+      "hora": "19:00",
+      "zona": "Costa Rica",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "evento": "Chicago Bulls vs. Detroit Pistons",
+      "canales": [
+        "NBA League Pass"
+      ],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-26",
+      "hora": "19:00",
+      "zona": "Costa Rica",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "evento": "Dallas Mavericks vs. Phoenix Suns",
+      "canales": [
+        "Arizona's Family CBS5",
+        "KFAA-TV",
+        "MavsTV",
+        "NBA TV",
+        "Suns Live"
+      ],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-26",
+      "hora": "21:30",
+      "zona": "Costa Rica",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "evento": "LA Clippers vs. Memphis Grizzlies",
+      "canales": [
+        "ClipperVision",
+        "DAZN MEM",
+        "NBA League Pass"
       ],
       "importante": false,
       "fuente": "ESPN"
