@@ -1,81 +1,10 @@
 {
   "version_script": "v7-espn-localia",
-  "actualizado": "2026-12-19T15:05:22.936522-06:00",
+  "actualizado": "2026-12-19T22:34:18.596447-06:00",
   "zona_horaria": "America/Costa_Rica",
   "periodo_hasta": "2026-12-25",
-  "cantidad_eventos": 69,
+  "cantidad_eventos": 64,
   "eventos": [
-    {
-      "fecha": "2026-12-19",
-      "hora": "17:00",
-      "zona": "Costa Rica",
-      "deporte": "Baloncesto",
-      "liga": "NBA",
-      "evento": "Charlotte Hornets vs. Portland Trail Blazers",
-      "canales": [
-        "BlazerVision",
-        "KUNP 16",
-        "NBA League Pass"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-19",
-      "hora": "18:00",
-      "zona": "Costa Rica",
-      "deporte": "Baloncesto",
-      "liga": "NBA",
-      "evento": "Atlanta Hawks vs. Orlando Magic",
-      "canales": [
-        "NBA League Pass"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-19",
-      "hora": "19:00",
-      "zona": "Costa Rica",
-      "deporte": "Baloncesto",
-      "liga": "NBA",
-      "evento": "Dallas Mavericks vs. Chicago Bulls",
-      "canales": [
-        "KFAA-TV",
-        "MavsTV",
-        "NBA League Pass"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-19",
-      "hora": "20:00",
-      "zona": "Costa Rica",
-      "deporte": "Baloncesto",
-      "liga": "NBA",
-      "evento": "Denver Nuggets vs. Los Angeles Lakers",
-      "canales": [
-        "NBA TV",
-        "Spectrum Sports Net",
-        "Spectrum Sports Net +"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-19",
-      "hora": "20:00",
-      "zona": "Costa Rica",
-      "deporte": "Fútbol",
-      "liga": "Liga Promerica de Costa Rica",
-      "evento": "Sporting San José vs. Alajuelense",
-      "canales": [
-        "FOX"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
     {
       "fecha": "2026-12-20",
       "hora": "05:30",
