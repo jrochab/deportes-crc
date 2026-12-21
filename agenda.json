@@ -1,9 +1,9 @@
 {
   "version_script": "v7-espn-localia",
-  "actualizado": "2026-12-20T22:59:37.939972-06:00",
+  "actualizado": "2026-12-21T08:47:25.319670-06:00",
   "zona_horaria": "America/Costa_Rica",
-  "periodo_hasta": "2026-12-26",
-  "cantidad_eventos": 50,
+  "periodo_hasta": "2026-12-27",
+  "cantidad_eventos": 65,
   "eventos": [
     {
       "fecha": "2026-12-21",
@@ -703,6 +703,212 @@
         "ClipperVision",
         "DAZN MEM",
         "NBA League Pass"
+      ],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-27",
+      "hora": "08:00",
+      "zona": "Costa Rica",
+      "deporte": "Fútbol",
+      "liga": "Premier League",
+      "evento": "Coventry City vs. Chelsea",
+      "canales": [],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-27",
+      "hora": "10:30",
+      "zona": "Costa Rica",
+      "deporte": "Fútbol",
+      "liga": "Premier League",
+      "evento": "Manchester United vs. Nottingham Forest",
+      "canales": [],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-27",
+      "hora": "13:00",
+      "zona": "Costa Rica",
+      "deporte": "Fútbol",
+      "liga": "Premier League",
+      "evento": "Crystal Palace vs. Arsenal",
+      "canales": [],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-27",
+      "hora": "14:30",
+      "zona": "Costa Rica",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "evento": "Houston Rockets vs. Oklahoma City Thunder",
+      "canales": [
+        "KSBI",
+        "NBA League Pass",
+        "Thunder App"
+      ],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-27",
+      "hora": "17:00",
+      "zona": "Costa Rica",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "evento": "Cleveland Cavaliers vs. Washington Wizards",
+      "canales": [
+        "DAZN CLE",
+        "MNMT",
+        "NBA League Pass"
+      ],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-27",
+      "hora": "17:00",
+      "zona": "Costa Rica",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "evento": "Miami Heat vs. Charlotte Hornets",
+      "canales": [
+        "NBA League Pass"
+      ],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-27",
+      "hora": "17:00",
+      "zona": "Costa Rica",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "evento": "New York Knicks vs. Brooklyn Nets",
+      "canales": [
+        "DAZN (YES)",
+        "NBA League Pass"
+      ],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-27",
+      "hora": "17:00",
+      "zona": "Costa Rica",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "evento": "Orlando Magic vs. Milwaukee Bucks",
+      "canales": [
+        "Bucks App",
+        "MyMi",
+        "NBA League Pass"
+      ],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-27",
+      "hora": "17:00",
+      "zona": "Costa Rica",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "evento": "Sacramento Kings vs. Utah Jazz",
+      "canales": [
+        "Jazz+",
+        "KJZZ-TV",
+        "NBA League Pass"
+      ],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-27",
+      "hora": "18:00",
+      "zona": "Costa Rica",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "evento": "Detroit Pistons vs. Portland Trail Blazers",
+      "canales": [
+        "BlazerVision",
+        "NBA League Pass"
+      ],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-27",
+      "hora": "18:00",
+      "zona": "Costa Rica",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "evento": "San Antonio Spurs vs. Atlanta Hawks",
+      "canales": [
+        "DAZN SAS",
+        "NBA League Pass"
+      ],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-27",
+      "hora": "19:00",
+      "zona": "Costa Rica",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "evento": "Denver Nuggets vs. Indiana Pacers",
+      "canales": [
+        "DAZN IND",
+        "NBA League Pass"
+      ],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-27",
+      "hora": "19:30",
+      "zona": "Costa Rica",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "evento": "Golden State Warriors vs. Minnesota Timberwolves",
+      "canales": [
+        "DAZN MIN",
+        "NBA League Pass"
+      ],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-27",
+      "hora": "20:00",
+      "zona": "Costa Rica",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "evento": "LA Clippers vs. Philadelphia 76ers",
+      "canales": [
+        "ClipperVision",
+        "NBA League Pass"
+      ],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2026-12-27",
+      "hora": "20:00",
+      "zona": "Costa Rica",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "evento": "Los Angeles Lakers vs. Memphis Grizzlies",
+      "canales": [
+        "DAZN MEM",
+        "NBA TV",
+        "Spectrum Sports Net",
+        "Spectrum Sports Net +"
       ],
       "importante": false,
       "fuente": "ESPN"
