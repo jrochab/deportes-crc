@@ -1,54 +1,10 @@
 {
   "version_script": "v7-espn-localia",
-  "actualizado": "2026-12-22T16:53:47.530142-06:00",
+  "actualizado": "2026-12-22T23:39:00.639041-06:00",
   "zona_horaria": "America/Costa_Rica",
   "periodo_hasta": "2026-12-28",
-  "cantidad_eventos": 59,
+  "cantidad_eventos": 56,
   "eventos": [
-    {
-      "fecha": "2026-12-22",
-      "hora": "18:00",
-      "zona": "Costa Rica",
-      "deporte": "Baloncesto",
-      "liga": "NBA",
-      "evento": "Washington Wizards vs. Toronto Raptors",
-      "canales": [
-        "MNMT",
-        "NBA League Pass"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-22",
-      "hora": "19:00",
-      "zona": "Costa Rica",
-      "deporte": "Baloncesto",
-      "liga": "NBA",
-      "evento": "Oklahoma City Thunder vs. Detroit Pistons",
-      "canales": [
-        "KSBI",
-        "NBC",
-        "Thunder App"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-22",
-      "hora": "21:30",
-      "zona": "Costa Rica",
-      "deporte": "Baloncesto",
-      "liga": "NBA",
-      "evento": "Golden State Warriors vs. Dallas Mavericks",
-      "canales": [
-        "KFAA-TV",
-        "MavsTV",
-        "NBC"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
     {
       "fecha": "2026-12-23",
       "hora": "18:00",
@@ -357,7 +313,10 @@
       "deporte": "Fútbol",
       "liga": "Premier League",
       "evento": "Aston Villa vs. Leeds United",
-      "canales": [],
+      "canales": [
+        "USA Net",
+        "Universo"
+      ],
       "importante": false,
       "fuente": "ESPN"
     },
@@ -368,7 +327,10 @@
       "deporte": "Fútbol",
       "liga": "Premier League",
       "evento": "Everton vs. Sunderland",
-      "canales": [],
+      "canales": [
+        "USA Net",
+        "Universo"
+      ],
       "importante": false,
       "fuente": "ESPN"
     },
@@ -379,7 +341,9 @@
       "deporte": "Fútbol",
       "liga": "Premier League",
       "evento": "Fulham vs. Brighton & Hove Albion",
-      "canales": [],
+      "canales": [
+        "Peacock"
+      ],
       "importante": false,
       "fuente": "ESPN"
     },
@@ -390,7 +354,9 @@
       "deporte": "Fútbol",
       "liga": "Premier League",
       "evento": "Ipswich Town vs. Brentford",
-      "canales": [],
+      "canales": [
+        "Peacock"
+      ],
       "importante": false,
       "fuente": "ESPN"
     },
@@ -401,7 +367,9 @@
       "deporte": "Fútbol",
       "liga": "Premier League",
       "evento": "Tottenham Hotspur vs. AFC Bournemouth",
-      "canales": [],
+      "canales": [
+        "Peacock"
+      ],
       "importante": false,
       "fuente": "ESPN"
     },
@@ -412,7 +380,11 @@
       "deporte": "Fútbol",
       "liga": "Premier League",
       "evento": "Hull City vs. Liverpool",
-      "canales": [],
+      "canales": [
+        "NBC",
+        "Tele",
+        "Universo"
+      ],
       "importante": false,
       "fuente": "ESPN"
     },
@@ -439,7 +411,11 @@
       "deporte": "Fútbol",
       "liga": "Premier League",
       "evento": "Newcastle United vs. Manchester City",
-      "canales": [],
+      "canales": [
+        "NBC",
+        "Tele",
+        "Universo"
+      ],
       "importante": false,
       "fuente": "ESPN"
     },
@@ -566,7 +542,10 @@
       "deporte": "Fútbol",
       "liga": "Premier League",
       "evento": "Coventry City vs. Chelsea",
-      "canales": [],
+      "canales": [
+        "Tele",
+        "USA Net"
+      ],
       "importante": false,
       "fuente": "ESPN"
     },
@@ -577,7 +556,10 @@
       "deporte": "Fútbol",
       "liga": "Premier League",
       "evento": "Manchester United vs. Nottingham Forest",
-      "canales": [],
+      "canales": [
+        "Tele",
+        "USA Net"
+      ],
       "importante": false,
       "fuente": "ESPN"
     },
@@ -588,7 +570,10 @@
       "deporte": "Fútbol",
       "liga": "Premier League",
       "evento": "Crystal Palace vs. Arsenal",
-      "canales": [],
+      "canales": [
+        "NBC",
+        "Tele"
+      ],
       "importante": false,
       "fuente": "ESPN"
     },
