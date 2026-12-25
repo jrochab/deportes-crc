@@ -1,52 +1,10 @@
 {
   "version_script": "v7-espn-localia",
-  "actualizado": "2026-12-25T07:27:23.783397-06:00",
+  "actualizado": "2026-12-25T16:40:13.639299-06:00",
   "zona_horaria": "America/Costa_Rica",
   "periodo_hasta": "2026-12-31",
-  "cantidad_eventos": 74,
+  "cantidad_eventos": 71,
   "eventos": [
-    {
-      "fecha": "2026-12-25",
-      "hora": "11:00",
-      "zona": "Costa Rica",
-      "deporte": "Baloncesto",
-      "liga": "NBA",
-      "evento": "New York Knicks vs. San Antonio Spurs",
-      "canales": [
-        "ABC",
-        "ESPN"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-25",
-      "hora": "13:30",
-      "zona": "Costa Rica",
-      "deporte": "Baloncesto",
-      "liga": "NBA",
-      "evento": "Boston Celtics vs. Miami Heat",
-      "canales": [
-        "ABC",
-        "ESPN"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-25",
-      "hora": "16:00",
-      "zona": "Costa Rica",
-      "deporte": "Baloncesto",
-      "liga": "NBA",
-      "evento": "Los Angeles Lakers vs. Philadelphia 76ers",
-      "canales": [
-        "ABC",
-        "ESPN"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
     {
       "fecha": "2026-12-25",
       "hora": "19:00",
