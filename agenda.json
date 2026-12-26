@@ -1,38 +1,10 @@
 {
   "version_script": "v7-espn-localia",
-  "actualizado": "2026-12-25T16:40:13.639299-06:00",
+  "actualizado": "2026-12-25T23:27:59.382861-06:00",
   "zona_horaria": "America/Costa_Rica",
   "periodo_hasta": "2026-12-31",
-  "cantidad_eventos": 71,
+  "cantidad_eventos": 69,
   "eventos": [
-    {
-      "fecha": "2026-12-25",
-      "hora": "19:00",
-      "zona": "Costa Rica",
-      "deporte": "Baloncesto",
-      "liga": "NBA",
-      "evento": "Minnesota Timberwolves vs. Oklahoma City Thunder",
-      "canales": [
-        "ABC",
-        "ESPN"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-25",
-      "hora": "21:30",
-      "zona": "Costa Rica",
-      "deporte": "Baloncesto",
-      "liga": "NBA",
-      "evento": "Golden State Warriors vs. Denver Nuggets",
-      "canales": [
-        "ABC",
-        "ESPN"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
     {
       "fecha": "2026-12-26",
       "hora": "06:30",
