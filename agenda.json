@@ -1,24 +1,10 @@
 {
   "version_script": "v7-espn-localia",
-  "actualizado": "2026-12-25T23:27:59.382861-06:00",
+  "actualizado": "2026-12-26T06:45:29.198371-06:00",
   "zona_horaria": "America/Costa_Rica",
-  "periodo_hasta": "2026-12-31",
-  "cantidad_eventos": 69,
+  "periodo_hasta": "2027-01-01",
+  "cantidad_eventos": 75,
   "eventos": [
-    {
-      "fecha": "2026-12-26",
-      "hora": "06:30",
-      "zona": "Costa Rica",
-      "deporte": "Fútbol",
-      "liga": "Premier League",
-      "evento": "Aston Villa vs. Leeds United",
-      "canales": [
-        "USA Net",
-        "Universo"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
     {
       "fecha": "2026-12-26",
       "hora": "09:00",
@@ -971,6 +957,100 @@
         "Arizona's Family 3TV",
         "NBA TV",
         "Suns Live"
+      ],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2027-01-01",
+      "hora": "14:00",
+      "zona": "Costa Rica",
+      "deporte": "Fútbol",
+      "liga": "Premier League",
+      "evento": "Leeds United vs. Everton",
+      "canales": [],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2027-01-01",
+      "hora": "16:00",
+      "zona": "Costa Rica",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "evento": "Washington Wizards vs. San Antonio Spurs",
+      "canales": [
+        "DAZN SAS",
+        "MNMT",
+        "NBA TV"
+      ],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2027-01-01",
+      "hora": "18:30",
+      "zona": "Costa Rica",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "evento": "Detroit Pistons vs. Orlando Magic",
+      "canales": [
+        "NBA TV"
+      ],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2027-01-01",
+      "hora": "18:30",
+      "zona": "Costa Rica",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "evento": "Toronto Raptors vs. LA Clippers",
+      "canales": [
+        "ClipperVision"
+      ],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2027-01-01",
+      "hora": "19:00",
+      "zona": "Costa Rica",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "evento": "Milwaukee Bucks vs. Philadelphia 76ers",
+      "canales": [
+        "Bucks App",
+        "MyMi"
+      ],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2027-01-01",
+      "hora": "19:30",
+      "zona": "Costa Rica",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "evento": "Houston Rockets vs. Dallas Mavericks",
+      "canales": [
+        "KFAA-TV",
+        "MavsTV"
+      ],
+      "importante": false,
+      "fuente": "ESPN"
+    },
+    {
+      "fecha": "2027-01-01",
+      "hora": "20:30",
+      "zona": "Costa Rica",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "evento": "Utah Jazz vs. Boston Celtics",
+      "canales": [
+        "Jazz+",
+        "KJZZ-TV"
       ],
       "importante": false,
       "fuente": "ESPN"
