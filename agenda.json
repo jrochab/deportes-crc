@@ -1,67 +1,10 @@
 {
   "version_script": "v7-espn-localia",
-  "actualizado": "2026-12-27T06:56:49.853699-06:00",
+  "actualizado": "2026-12-27T16:01:18.355066-06:00",
   "zona_horaria": "America/Costa_Rica",
   "periodo_hasta": "2027-01-02",
-  "cantidad_eventos": 91,
+  "cantidad_eventos": 87,
   "eventos": [
-    {
-      "fecha": "2026-12-27",
-      "hora": "08:00",
-      "zona": "Costa Rica",
-      "deporte": "Fútbol",
-      "liga": "Premier League",
-      "evento": "Coventry City vs. Chelsea",
-      "canales": [
-        "Tele",
-        "USA Net"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-27",
-      "hora": "10:30",
-      "zona": "Costa Rica",
-      "deporte": "Fútbol",
-      "liga": "Premier League",
-      "evento": "Manchester United vs. Nottingham Forest",
-      "canales": [
-        "Tele",
-        "USA Net"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-27",
-      "hora": "13:00",
-      "zona": "Costa Rica",
-      "deporte": "Fútbol",
-      "liga": "Premier League",
-      "evento": "Crystal Palace vs. Arsenal",
-      "canales": [
-        "NBC",
-        "Tele"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-27",
-      "hora": "14:30",
-      "zona": "Costa Rica",
-      "deporte": "Baloncesto",
-      "liga": "NBA",
-      "evento": "Houston Rockets vs. Oklahoma City Thunder",
-      "canales": [
-        "KSBI",
-        "NBA League Pass",
-        "Thunder App"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
     {
       "fecha": "2026-12-27",
       "hora": "17:00",
@@ -482,7 +425,9 @@
       "deporte": "Fútbol",
       "liga": "Premier League",
       "evento": "Fulham vs. Arsenal",
-      "canales": [],
+      "canales": [
+        "Peacock"
+      ],
       "importante": false,
       "fuente": "ESPN"
     },
@@ -493,7 +438,9 @@
       "deporte": "Fútbol",
       "liga": "Premier League",
       "evento": "Manchester United vs. Sunderland",
-      "canales": [],
+      "canales": [
+        "Peacock"
+      ],
       "importante": false,
       "fuente": "ESPN"
     },
@@ -504,7 +451,9 @@
       "deporte": "Fútbol",
       "liga": "Premier League",
       "evento": "Newcastle United vs. Nottingham Forest",
-      "canales": [],
+      "canales": [
+        "Peacock"
+      ],
       "importante": false,
       "fuente": "ESPN"
     },
@@ -515,7 +464,10 @@
       "deporte": "Fútbol",
       "liga": "Premier League",
       "evento": "Aston Villa vs. Liverpool",
-      "canales": [],
+      "canales": [
+        "USA Net",
+        "Universo"
+      ],
       "importante": false,
       "fuente": "ESPN"
     },
@@ -526,7 +478,9 @@
       "deporte": "Fútbol",
       "liga": "Premier League",
       "evento": "Ipswich Town vs. Chelsea",
-      "canales": [],
+      "canales": [
+        "Peacock"
+      ],
       "importante": false,
       "fuente": "ESPN"
     },
