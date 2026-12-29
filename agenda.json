@@ -1,38 +1,10 @@
 {
   "version_script": "v7-espn-localia",
-  "actualizado": "2026-12-28T10:04:55.314264-06:00",
+  "actualizado": "2026-12-28T19:41:00.764418-06:00",
   "zona_horaria": "America/Costa_Rica",
   "periodo_hasta": "2027-01-03",
-  "cantidad_eventos": 214,
+  "cantidad_eventos": 212,
   "eventos": [
-    {
-      "fecha": "2026-12-28",
-      "hora": "18:30",
-      "zona": "Costa Rica",
-      "deporte": "Baloncesto",
-      "liga": "NBA",
-      "evento": "Toronto Raptors vs. New Orleans Pelicans",
-      "canales": [
-        "GCSEN",
-        "NBA League Pass",
-        "Pelicans.com"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-28",
-      "hora": "19:00",
-      "zona": "Costa Rica",
-      "deporte": "Baloncesto",
-      "liga": "NBA",
-      "evento": "Boston Celtics vs. Cleveland Cavaliers",
-      "canales": [
-        "NBC"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
     {
       "fecha": "2026-12-28",
       "hora": "20:00",
@@ -588,9 +560,7 @@
       "deporte": "Baloncesto",
       "liga": "NBA",
       "evento": "Detroit Pistons vs. Orlando Magic",
-      "canales": [
-        "NBA TV"
-      ],
+      "canales": [],
       "importante": false,
       "fuente": "ESPN"
     },
@@ -633,7 +603,8 @@
       "canales": [
         "KFAA-TV",
         "MavsTV",
-        "NBA League Pass"
+        "NBA League Pass",
+        "NBA TV"
       ],
       "importante": false,
       "fuente": "ESPN"
