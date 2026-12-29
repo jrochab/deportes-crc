@@ -1,50 +1,10 @@
 {
   "version_script": "v7-espn-localia",
-  "actualizado": "2026-12-29T08:49:43.662841-06:00",
+  "actualizado": "2026-12-29T17:20:50.780599-06:00",
   "zona_horaria": "America/Costa_Rica",
   "periodo_hasta": "2027-01-04",
-  "cantidad_eventos": 361,
+  "cantidad_eventos": 358,
   "eventos": [
-    {
-      "fecha": "2026-12-29",
-      "hora": "13:30",
-      "zona": "Costa Rica",
-      "deporte": "Fútbol",
-      "liga": "Premier League",
-      "evento": "Hull City vs. Leeds United",
-      "canales": [
-        "Peacock"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-29",
-      "hora": "13:30",
-      "zona": "Costa Rica",
-      "deporte": "Fútbol",
-      "liga": "Premier League",
-      "evento": "Tottenham Hotspur vs. Brighton & Hove Albion",
-      "canales": [
-        "Peacock"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-29",
-      "hora": "14:15",
-      "zona": "Costa Rica",
-      "deporte": "Fútbol",
-      "liga": "Premier League",
-      "evento": "Everton vs. Manchester City",
-      "canales": [
-        "USA Net",
-        "Universo"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
     {
       "fecha": "2026-12-29",
       "hora": "18:00",
