@@ -1,140 +1,10 @@
 {
   "version_script": "v7-espn-localia",
-  "actualizado": "2026-12-29T17:20:50.780599-06:00",
+  "actualizado": "2026-12-29T23:50:14.025808-06:00",
   "zona_horaria": "America/Costa_Rica",
   "periodo_hasta": "2027-01-04",
-  "cantidad_eventos": 358,
+  "cantidad_eventos": 349,
   "eventos": [
-    {
-      "fecha": "2026-12-29",
-      "hora": "18:00",
-      "zona": "Costa Rica",
-      "deporte": "Baloncesto",
-      "liga": "NBA",
-      "evento": "Atlanta Hawks vs. Chicago Bulls",
-      "canales": [
-        "NBA League Pass"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-29",
-      "hora": "18:00",
-      "zona": "Costa Rica",
-      "deporte": "Baloncesto",
-      "liga": "NBA",
-      "evento": "Charlotte Hornets vs. Orlando Magic",
-      "canales": [
-        "NBA League Pass"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-29",
-      "hora": "18:00",
-      "zona": "Costa Rica",
-      "deporte": "Baloncesto",
-      "liga": "NBA",
-      "evento": "Indiana Pacers vs. LA Clippers",
-      "canales": [
-        "ClipperVision",
-        "DAZN IND",
-        "NBA League Pass"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-29",
-      "hora": "19:00",
-      "zona": "Costa Rica",
-      "deporte": "Baloncesto",
-      "liga": "NBA",
-      "evento": "Dallas Mavericks vs. Miami Heat",
-      "canales": [
-        "NBC"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-29",
-      "hora": "19:00",
-      "zona": "Costa Rica",
-      "deporte": "Baloncesto",
-      "liga": "NBA",
-      "evento": "Memphis Grizzlies vs. San Antonio Spurs",
-      "canales": [
-        "DAZN MEM",
-        "DAZN SAS",
-        "NBA League Pass"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-29",
-      "hora": "19:00",
-      "zona": "Costa Rica",
-      "deporte": "Baloncesto",
-      "liga": "NBA",
-      "evento": "Oklahoma City Thunder vs. Milwaukee Bucks",
-      "canales": [
-        "Bucks App",
-        "KSBI",
-        "MyMi",
-        "NBA League Pass",
-        "Thunder App"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-29",
-      "hora": "21:00",
-      "zona": "Costa Rica",
-      "deporte": "Baloncesto",
-      "liga": "NBA",
-      "evento": "Portland Trail Blazers vs. Brooklyn Nets",
-      "canales": [
-        "BlazerVision",
-        "DAZN (YES)",
-        "KUNP 16",
-        "NBA League Pass"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-29",
-      "hora": "21:00",
-      "zona": "Costa Rica",
-      "deporte": "Baloncesto",
-      "liga": "NBA",
-      "evento": "Sacramento Kings vs. Philadelphia 76ers",
-      "canales": [
-        "NBA League Pass"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
-    {
-      "fecha": "2026-12-29",
-      "hora": "21:30",
-      "zona": "Costa Rica",
-      "deporte": "Baloncesto",
-      "liga": "NBA",
-      "evento": "Los Angeles Lakers vs. Houston Rockets",
-      "canales": [
-        "NBC",
-        "Spectrum Sports Net",
-        "Spectrum Sports Net +"
-      ],
-      "importante": false,
-      "fuente": "ESPN"
-    },
     {
       "fecha": "2026-12-30",
       "hora": "13:30",
@@ -463,7 +333,10 @@
       "deporte": "Fútbol",
       "liga": "Premier League",
       "evento": "Leeds United vs. Everton",
-      "canales": [],
+      "canales": [
+        "USA Net",
+        "Universo"
+      ],
       "importante": false,
       "fuente": "ESPN"
     },
@@ -573,7 +446,10 @@
       "deporte": "Fútbol",
       "liga": "Premier League",
       "evento": "Brighton & Hove Albion vs. Manchester United",
-      "canales": [],
+      "canales": [
+        "Tele",
+        "USA Net"
+      ],
       "importante": false,
       "fuente": "ESPN"
     },
@@ -624,7 +500,9 @@
       "deporte": "Fútbol",
       "liga": "Premier League",
       "evento": "Arsenal vs. Ipswich Town",
-      "canales": [],
+      "canales": [
+        "Peacock"
+      ],
       "importante": false,
       "fuente": "ESPN"
     },
@@ -635,7 +513,9 @@
       "deporte": "Fútbol",
       "liga": "Premier League",
       "evento": "Brentford vs. Crystal Palace",
-      "canales": [],
+      "canales": [
+        "Peacock"
+      ],
       "importante": false,
       "fuente": "ESPN"
     },
@@ -646,7 +526,10 @@
       "deporte": "Fútbol",
       "liga": "Premier League",
       "evento": "Liverpool vs. Coventry City",
-      "canales": [],
+      "canales": [
+        "Tele",
+        "USA Net"
+      ],
       "importante": false,
       "fuente": "ESPN"
     },
@@ -657,7 +540,9 @@
       "deporte": "Fútbol",
       "liga": "Premier League",
       "evento": "Nottingham Forest vs. Fulham",
-      "canales": [],
+      "canales": [
+        "Peacock"
+      ],
       "importante": false,
       "fuente": "ESPN"
     },
@@ -668,7 +553,9 @@
       "deporte": "Fútbol",
       "liga": "Premier League",
       "evento": "Sunderland vs. Hull City",
-      "canales": [],
+      "canales": [
+        "Peacock"
+      ],
       "importante": false,
       "fuente": "ESPN"
     },
@@ -693,7 +580,9 @@
       "deporte": "Fútbol",
       "liga": "Ligue 1",
       "evento": "Brest vs. Marseille",
-      "canales": [],
+      "canales": [
+        "beIn Sports"
+      ],
       "importante": false,
       "fuente": "ESPN"
     },
@@ -717,7 +606,9 @@
       "deporte": "Fútbol",
       "liga": "Premier League",
       "evento": "AFC Bournemouth vs. Aston Villa",
-      "canales": [],
+      "canales": [
+        "NBC"
+      ],
       "importante": false,
       "fuente": "ESPN"
     },
@@ -767,7 +658,9 @@
       "deporte": "Fútbol",
       "liga": "Ligue 1",
       "evento": "AS Monaco vs. Nice",
-      "canales": [],
+      "canales": [
+        "beIn Sports"
+      ],
       "importante": false,
       "fuente": "ESPN"
     },
@@ -1792,6 +1685,7 @@
       "liga": "Serie A",
       "evento": "Internazionale vs. Sassuolo",
       "canales": [
+        "CBSSN",
         "Paramount+"
       ],
       "importante": false,
@@ -1842,7 +1736,9 @@
       "deporte": "Fútbol",
       "liga": "Ligue 1",
       "evento": "Le Mans vs. Lyon",
-      "canales": [],
+      "canales": [
+        "beIn Sports"
+      ],
       "importante": false,
       "fuente": "ESPN"
     },
@@ -1854,6 +1750,7 @@
       "liga": "Serie A",
       "evento": "Udinese vs. Atalanta",
       "canales": [
+        "CBSSN",
         "Paramount+"
       ],
       "importante": false,
@@ -1880,7 +1777,9 @@
       "deporte": "Fútbol",
       "liga": "Ligue 1",
       "evento": "Lille vs. Strasbourg",
-      "canales": [],
+      "canales": [
+        "beIn Sports"
+      ],
       "importante": false,
       "fuente": "ESPN"
     },
@@ -1966,7 +1865,9 @@
       "deporte": "Fútbol",
       "liga": "Ligue 1",
       "evento": "Lens vs. Paris Saint-Germain",
-      "canales": [],
+      "canales": [
+        "beIn Sports"
+      ],
       "importante": false,
       "fuente": "ESPN"
     },
